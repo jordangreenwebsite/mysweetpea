@@ -1,7 +1,17 @@
 ---
 import Site from '../layouts/Site.astro';
-const sources=import.meta.glob('../content/*.json',{eager:true,import:'default'});
-export function getStaticPaths(){const sources=import.meta.glob('../content/*.json',{eager:true,import:'default'});return Object.values(sources).map((page:any)=>({params:{slug:page.route||undefined},props:{page}}))}
+import {pages} from '../data/seo';
+export function getStaticPaths(){const sources=import.meta.glob('../content/*.json',{eager:true,import:'default'});return Object.values(sources).filter((page:any)=>!['home-2','weddings'].includes(page.route)).map((page:any)=>({params:{slug:page.route||undefined},props:{page}}))}
 const {page}=Astro.props;
+const meta=pages[page.route as keyof typeof pages]??page;
+let html=page.html as string;
+if(page.route===''||page.route==='pick-your-own'){
+ html=html.replace(/<h1(\s[^>]*)?>/gi,'<h2$1>').replace(/<\/h1>/gi,'</h2>').replace(/<h2(\s[^>]*)>([\s\S]*?)<\/h2>/i,'<h1$1>$2</h1>');
+}
+if(page.route==='contact-us'){
+ html=html.replace(/<div class="garden-text-51-102 garden-text">([\s\S]*?)<\/div>/,'<h1 class="garden-text-51-102 garden-text">$1</h1>').replace(/<div class="garden-text-51-120 garden-text">([\s\S]*?)<\/div>/,'<a class="garden-text-51-120 garden-text" href="tel:+447944495425">$1</a>').replace(/<div class="garden-text-51-124 garden-text">([\s\S]*?)<\/div>/,'<a class="garden-text-51-124 garden-text" href="mailto:mysweetpeaflowers@gmail.com">$1</a>');
+}
+if(page.route==='')html=html.replaceAll('href="/weddings/"','href="/weddings-shops-florists/"').replaceAll('href="/florists-shops/"','href="/weddings-shops-florists/"');
+if(page.route==='weddings-shops-florists')html=html.replace('proffesional','professional');
 ---
-<Site title={page.title} description={page.description} styles={page.styles} noindex={page.noindex}><Fragment set:html={page.html}/></Site>
+<Site title={meta.title} description={meta.description} image={meta.image} route={page.route} styles={page.styles} noindex={page.noindex}><Fragment set:html={html}/></Site>

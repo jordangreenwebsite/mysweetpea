@@ -1,0 +1,13 @@
+export const origin='https://www.mysweetpeaflowers.com';
+export const logo='/images/2026/01/983ce6ce-ba86-4995-bc2d-09680fdaece5-1-150x150.png';
+export const pages={
+'':{title:'British Flower Farm in Newent | My Sweet Pea Flowers',description:'Seasonal British flowers and sweet peas grown at Top Barn, Newent, Gloucestershire. Shop fresh bouquets, flower buckets and locally grown flowers for florists.',image:'/images/2026/01/sweet-pea-scaled.jpg'},
+'about-us':{title:'About Our Flower Farm in Newent | My Sweet Pea Flowers',description:'Meet Andrea and discover the family-run flower farm at Top Barn, Newent, growing fragrant sweet peas and traditional seasonal British flowers.',image:'/images/2026/01/13.jpg'},
+'bouquets':{title:'Fresh Flower Bouquets in Newent | My Sweet Pea Flowers',description:'Order seasonal, hand-tied bouquets from our Newent flower farm. Fresh flowers for farm collection, gift bouquets and bundles for events.',image:'/images/2026/01/e4f49b7f-6447-4519-aa25-2ee352c323c5.jpg'},
+'flower-buckets':{title:'DIY Flower Buckets in Gloucestershire | My Sweet Pea Flowers',description:'Buy seasonal, farm-grown flower buckets in Newent for weddings, events and DIY arrangements. Small, medium and large buckets for collection.',image:'/images/2026/01/1-1-scaled.jpg'},
+'pick-your-own':{title:'Pick Your Own Flowers in Newent | My Sweet Pea Flowers',description:'Our pick-your-own flower days are coming soon at Top Barn, Newent, Gloucestershire. Check back for confirmed dates and booking details.',image:'/images/2026/01/pick-your-own-scaled.jpg'},
+'weddings-shops-florists':{title:'British Wedding Flowers for Florists | My Sweet Pea Flowers',description:'Seasonal British wedding flowers and fresh stems for professional florists and floral designers, grown at our Newent farm in Gloucestershire.',image:'/images/2026/01/6.jpg'},
+'contact-us':{title:'Contact Our Newent Flower Farm | My Sweet Pea Flowers',description:'Contact My Sweet Pea Flowers at Top Barn, Great Boulsdon Farm, Newent, GL18 1JJ for seasonal availability, flower orders and enquiries.',image:'/images/2026/01/13.jpg'}
+};
+export const business={'@type':'LocalBusiness','@id':origin+'/#business',name:'My Sweet Pea Flowers',url:origin+'/',image:origin+pages[''].image,logo:origin+logo,telephone:'+447944495425',email:'mysweetpeaflowers@gmail.com',address:{'@type':'PostalAddress',streetAddress:'Top Barn, Great Boulsdon Farm',addressLocality:'Newent',addressRegion:'Gloucestershire',postalCode:'GL18 1JJ',addressCountry:'GB'},sameAs:['https://www.facebook.com/profile.php?id=61581862966366','https://www.instagram.com/mysweetpeaflowers']};
+export function pageUrl(route=''){return origin+'/'+(route?route+'/':'')}

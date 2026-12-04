@@ -3,8 +3,16 @@ const wa="https://wa.me/447944495425?text=Hi%2C%20I%27m%20interested%20in%20your
 ---
 <header class="site-header"><div class="header-inner"><a href="/" aria-label="My Sweet Pea Flowers home"><img src="/images/2026/01/983ce6ce-ba86-4995-bc2d-09680fdaece5-1-150x150.png" alt="My Sweet Pea Flowers" width="150" height="150"/></a><button class="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button><nav id="site-nav" aria-label="Main navigation"><a href="/">Home</a><details><summary>Services</summary><div><a href="/bouquets/">Bouquets</a><a href="/pick-your-own/">Pick your Own</a><a href="/weddings-shops-florists/">Weddings, Shops &amp; Florists</a></div></details><details><summary>Shop</summary><div><a href="/bouquets/">Gift Bouquets</a><a href="/flower-buckets/">Flower Buckets</a></div></details><a href="/about-us/">About Us</a><a href="/contact-us/">Contact us</a><a class="mobile-wa" href={wa}>WhatsApp Us</a></nav><a class="header-wa" href={wa}>WhatsApp Us</a></div></header>
 <script>
-const button=document.querySelector<HTMLButtonElement>('.menu-toggle');const nav=document.querySelector('#site-nav');
-function close(){nav?.classList.remove('open');button?.setAttribute('aria-expanded','false');button?.setAttribute('aria-label','Open navigation');nav?.querySelectorAll('details').forEach(d=>d.open=false)}
+const button=document.querySelector<HTMLButtonElement>('.menu-toggle');
+const nav=document.querySelector<HTMLElement>('#site-nav');
+const groups=Array.from(nav?.querySelectorAll<HTMLDetailsElement>('details')??[]);
+function closeGroups(except?:HTMLDetailsElement){groups.forEach(d=>{if(d!==except)d.open=false})}
+function close(){closeGroups();nav?.classList.remove('open');button?.setAttribute('aria-expanded','false');button?.setAttribute('aria-label','Open navigation')}
 button?.addEventListener('click',()=>{if(nav?.classList.contains('open'))close();else{nav?.classList.add('open');button?.setAttribute('aria-expanded','true');button?.setAttribute('aria-label','Close navigation')}});
-nav?.querySelectorAll('a').forEach(a=>a.addEventListener('click',close));document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});document.addEventListener('click',e=>{if(e.target instanceof Node&&!nav?.contains(e.target)&&!button?.contains(e.target))close()});
+groups.forEach(d=>{d.querySelector('summary')?.addEventListener('click',()=>closeGroups(d));d.addEventListener('toggle',()=>{if(d.open)closeGroups(d)})});
+document.addEventListener('pointerdown',e=>{if(!(e.target instanceof Node))return;const target=e.target;groups.forEach(d=>{if(!d.contains(target))d.open=false});if(!nav?.contains(target)&&!button?.contains(target))close()},true);
+document.addEventListener('focusin',e=>{if(e.target instanceof Node){const target=e.target;groups.forEach(d=>{if(!d.contains(target))d.open=false})}});
+nav?.querySelectorAll('a').forEach(a=>a.addEventListener('click',close));
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){const active=groups.find(d=>d.open);if(active){closeGroups();active.querySelector('summary')?.focus()}else{close();if(button?.offsetParent)button.focus()}}});
+matchMedia('(min-width:1024px)').addEventListener('change',close);
 </script>
