@@ -1,0 +1,7 @@
+---
+import Site from '../layouts/Site.astro';
+const sources=import.meta.glob('../content/*.json',{eager:true,import:'default'});
+export function getStaticPaths(){const sources=import.meta.glob('../content/*.json',{eager:true,import:'default'});return Object.values(sources).map((page:any)=>({params:{slug:page.route||undefined},props:{page}}))}
+const {page}=Astro.props;
+---
+<Site title={page.title} description={page.description} styles={page.styles} noindex={page.noindex}><Fragment set:html={page.html}/></Site>
