@@ -118,5 +118,45 @@ export const journal = [
     "tip": "At Top Barn we grow seasonal British flowers near Newent. Contact us before visiting and we can discuss suitable options for a gift, home arrangement or event.",
     "related": "/flowers-for-sale-newent/",
     "source": ""
+  },
+  {
+    "route": "flower-journal/winter-wreath-care",
+    "title": "How to look after a handmade winter wreath",
+    "description": "A handmade winter wreath can bring natural texture to your entrance during colder months.",
+    "intro": "A handmade winter wreath can bring natural texture to your entrance during colder months.",
+    "body": "Check with the maker which materials have been used. A wreath containing natural foliage may benefit from a sheltered, cool outdoor position, but dried and fresh materials have different care needs. Avoid prolonged exposure to strong wind or direct heat, and check that the hanging point is secure.",
+    "tip": "Ask Andrea for care advice for your particular design, especially if you intend to hang it indoors or on an exposed door. Confirm current wreath availability before visiting.",
+    "related": "/winter-wreaths/",
+    "source": ""
+  },
+  {
+    "route": "flower-journal/ordering-wedding-flowers",
+    "title": "What to tell your florist when ordering wedding flowers",
+    "description": "A clear brief helps you and your florist make the best use of seasonal flowers.",
+    "intro": "A clear brief helps you and your florist make the best use of seasonal flowers.",
+    "body": "Include your date, venue, approximate budget, colour preferences and list of arrangements. Explain who will be responsible for collection, transport, arranging and setup. If you are planning DIY flowers, include the number and sizes of your containers.",
+    "tip": "Share inspiration but allow flexibility for weather and seasonal changes. Confirm the scope, final price and arrangements before booking. At Top Barn, Andrea can discuss wedding flowers as well as loose stems for DIY arrangements.",
+    "related": "/wedding-flowers/",
+    "source": ""
+  },
+  {
+    "route": "flower-journal/flowers-for-dinner-tables",
+    "title": "Choosing flowers for dinner tables and small events",
+    "description": "Table flowers need to suit the space as well as the occasion.",
+    "intro": "Table flowers need to suit the space as well as the occasion.",
+    "body": "Measure the table and consider the room needed for food, glasses and place settings. For a long table, several small arrangements may be more practical than a single large display. Low flowers can make it easier for guests to talk across the table.",
+    "tip": "Decide if you want to arrange the flowers yourself or enquire about prepared arrangements. Tell the grower how many tables you have, your colour preferences and the date before ordering.",
+    "related": "/table-flowers/",
+    "source": ""
+  },
+  {
+    "route": "flower-journal/collecting-flowers-from-farm",
+    "title": "How to collect flowers from a flower farm",
+    "description": "A little preparation helps protect your fresh flowers on their journey home.",
+    "intro": "A little preparation helps protect your fresh flowers on their journey home.",
+    "body": "Agree the collection time and check whether your flowers will be wrapped or supplied loose in buckets. Bring suitable containers if requested, keep them upright and avoid leaving flowers in a hot vehicle. Go straight to your destination where practical.",
+    "tip": "Once home, follow the grower's conditioning advice and use clean containers. At our Newent farm, collection is by arrangement, so please contact us before travelling.",
+    "related": "/flowers-for-sale-newent/",
+    "source": ""
   }
 ];

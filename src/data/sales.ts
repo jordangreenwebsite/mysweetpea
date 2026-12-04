@@ -333,5 +333,125 @@ export const sales = [
     ],
     "cta": "Enquire about event flowers",
     "link": "/contact-us/?service=Event%20flowers&from=%2Fevent-flowers%2F#enquiry"
+  },
+  {
+    "route": "table-flowers",
+    "title": "Seasonal Table Flowers in Gloucestershire | My Sweet Pea Flowers",
+    "description": "Bring natural colour to your table with British-grown flowers for dinners, small gatherings and special occasions.",
+    "h1": "Table flowers",
+    "intro": "Bring natural colour to your table with British-grown flowers for dinners, small gatherings and special occasions.",
+    "image": "/images/2026/01/sweet-peas-5-1024x683.jpg",
+    "sections": [
+      {
+        "heading": "Choosing table flowers",
+        "text": "Tell us how many tables you have and whether you need loose stems or arranged flowers. Low arrangements can help guests talk across a table; taller displays may suit a side table or entrance."
+      },
+      {
+        "heading": "Planning quantities",
+        "text": "A single bouquet can work for a small gathering; flower buckets give you more flexibility for several vessels. Send your date, container sizes and preferred colours before ordering."
+      },
+      {
+        "heading": "Collection and care",
+        "text": "We confirm availability and the arrangement scope before you pay. Collect from the farm by arrangement and keep stems in clean water away from heat."
+      }
+    ],
+    "cta": "Discuss your flowers",
+    "link": "https://wa.me/447944495425?text=Hello%20Andrea%2C%20I%20would%20like%20to%20ask%20about%20table%20flowers."
+  },
+  {
+    "route": "business-flowers",
+    "title": "Flowers for Businesses in Gloucestershire | My Sweet Pea Flowers",
+    "description": "Local businesses looking for seasonal flowers can enquire about fresh bouquets or loose stems from our Newent farm.",
+    "h1": "Business flowers",
+    "intro": "Local businesses looking for seasonal flowers can enquire about fresh bouquets or loose stems from our Newent farm.",
+    "image": "/images/2026/01/sweet-peas-5-1024x683.jpg",
+    "sections": [
+      {
+        "heading": "Flowers for your premises",
+        "text": "Tell us whether you need a bouquet for a reception, a table display for a café or flowers for an independent shop. We can discuss the appropriate quantity and style."
+      },
+      {
+        "heading": "Regular or one-off orders",
+        "text": "If you are interested in repeat orders, ask about seasonal availability and collection. A regular supply arrangement is agreed individually rather than sold as a guaranteed subscription."
+      },
+      {
+        "heading": "Trade supply",
+        "text": "Professional florists can also explore our trade flower supply. Prices, frequency and delivery or collection are agreed before any ongoing commitment."
+      }
+    ],
+    "cta": "Discuss your flowers",
+    "link": "https://wa.me/447944495425?text=Hello%20Andrea%2C%20I%20would%20like%20to%20ask%20about%20business%20flowers."
+  },
+  {
+    "route": "flower-subscriptions",
+    "title": "Seasonal Flower Subscription Enquiries in Newent | My Sweet Pea Flowers",
+    "description": "Enjoy seasonal flowers more often by asking about repeat bouquet orders from My Sweet Pea Flowers.",
+    "h1": "Regular seasonal flowers",
+    "intro": "Enjoy seasonal flowers more often by asking about repeat bouquet orders from My Sweet Pea Flowers.",
+    "image": "/images/2026/01/sweet-peas-5-1024x683.jpg",
+    "sections": [
+      {
+        "heading": "Discuss a regular bouquet",
+        "text": "Let us know how frequently you would like flowers and whether they are for your home or a gift. We will confirm whether a regular order is possible during the growing season."
+      },
+      {
+        "heading": "Flexible seasonal selection",
+        "text": "The flowers naturally change with the season. We can discuss your preferred colours but cannot guarantee a particular stem throughout the year."
+      },
+      {
+        "heading": "No automatic commitment",
+        "text": "This is an enquiry for a possible regular arrangement, not an active subscription or automatic payment plan. Confirm the price and collection arrangements with Andrea before committing."
+      }
+    ],
+    "cta": "Discuss your flowers",
+    "link": "https://wa.me/447944495425?text=Hello%20Andrea%2C%20I%20would%20like%20to%20ask%20about%20regular%20seasonal%20flowers."
+  },
+  {
+    "route": "sympathy-flowers",
+    "title": "Sympathy Flowers in Newent | My Sweet Pea Flowers",
+    "description": "A thoughtfully chosen bouquet can express care and support. Ask Andrea about seasonal flowers for a personal gesture of sympathy.",
+    "h1": "Sympathy flowers",
+    "intro": "A thoughtfully chosen bouquet can express care and support. Ask Andrea about seasonal flowers for a personal gesture of sympathy.",
+    "image": "/images/2026/01/sweet-peas-5-1024x683.jpg",
+    "sections": [
+      {
+        "heading": "A personal arrangement",
+        "text": "Tell us if you have a preferred colour, a meaningful flower or a message to accompany your bouquet. We can discuss the seasonal options and the arrangement you have in mind."
+      },
+      {
+        "heading": "Flowers for a remembrance gathering",
+        "text": "If you need flowers for a gathering, share the date and requirements in advance. We will confirm which arrangements we can provide; specialist funeral tributes are not advertised as guaranteed services."
+      },
+      {
+        "heading": "Order with care",
+        "text": "Contact Andrea to confirm availability and collection or any agreed delivery. For a gift bouquet, you can also see our existing bouquet options."
+      }
+    ],
+    "cta": "Discuss your flowers",
+    "link": "https://wa.me/447944495425?text=Hello%20Andrea%2C%20I%20would%20like%20to%20ask%20about%20sympathy%20flowers."
+  },
+  {
+    "route": "bespoke-flower-arrangements",
+    "title": "Bespoke Flower Arrangements in Gloucestershire | My Sweet Pea Flowers",
+    "description": "Tell Andrea about your occasion and the style of seasonal flowers you would like. Each enquiry starts with the flowers available and your preferences.",
+    "h1": "Bespoke flower arrangements",
+    "intro": "Tell Andrea about your occasion and the style of seasonal flowers you would like. Each enquiry starts with the flowers available and your preferences.",
+    "image": "/images/2026/01/sweet-peas-5-1024x683.jpg",
+    "sections": [
+      {
+        "heading": "Choose your style",
+        "text": "Consider colours, occasion, size and whether the flowers need to be arranged or supplied loose. Andrea can discuss what is practical for your date and budget."
+      },
+      {
+        "heading": "Seasonal choice",
+        "text": "We grow country garden flowers near Newent. Availability varies, so a flexible brief often works better than an exact list of flowers."
+      },
+      {
+        "heading": "Arrange your order",
+        "text": "Send your requirements and preferred collection date. We confirm the arrangement, price and collection or delivery before you order."
+      }
+    ],
+    "cta": "Discuss your flowers",
+    "link": "https://wa.me/447944495425?text=Hello%20Andrea%2C%20I%20would%20like%20to%20ask%20about%20bespoke%20flower%20arrangements."
   }
 ];
