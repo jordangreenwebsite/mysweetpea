@@ -1,0 +1,16 @@
+---
+const {category='',heading='Available flowers and wreaths'}=Astro.props;
+---
+<section class="sales-content flower-catalogue" data-category={category}><h2>{heading}</h2><p>Check the latest availability or ask Andrea about your order.</p><div class="catalogue-items"></div><p class="catalogue-status" role="status">Current listings are being loaded.</p><a href="https://wa.me/447944495425?text=Hello%20Andrea%2C%20what%20flowers%20are%20available%3F">Ask Andrea on WhatsApp</a></section>
+<script>
+const endpoint='https://portal.prunusmedia.com/api/public/flower-shop';
+for(const section of document.querySelectorAll<HTMLElement>('.flower-catalogue')){
+ const status=section.querySelector<HTMLElement>('.catalogue-status')!,list=section.querySelector<HTMLElement>('.catalogue-items')!;
+ fetch(endpoint,{cache:'no-store'}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(data=>{
+ const products=(Array.isArray(data.products)?data.products:[]).filter((p:any)=>p.stock>0&&(!section.dataset.category||p.category===section.dataset.category));
+ status.textContent=products.length?'':'No current online listings. Please ask about availability.';
+ for(const p of products){const article=document.createElement('article');article.className='catalogue-product';if(p.has_photo&&/^[a-f0-9-]{36}$/i.test(p.id)){const img=document.createElement('img');img.src=endpoint+'/photo/'+p.id;img.alt=p.name;img.loading='lazy';img.width=400;img.height=300;article.append(img)}const h=document.createElement('h3');h.textContent=p.name;article.append(h);const description=document.createElement('p');description.textContent=p.description||'';article.append(description);const price=document.createElement('strong');price.textContent=p.price_pence==null?'Price on request':'£'+(p.price_pence/100).toFixed(2);article.append(price);const label=document.createElement('label');label.textContent='Quantity ';const quantity=document.createElement('select');for(let i=1;i<=Math.min(p.stock,50);i++){const option=document.createElement('option');option.value=String(i);option.textContent=String(i);quantity.append(option)}label.append(quantity);article.append(label);const a=document.createElement('a');a.className='sales-cta';a.textContent='Enquire on WhatsApp';const update=()=>{a.href='https://wa.me/447944495425?text='+encodeURIComponent('Hello Andrea, I would like '+quantity.value+' × '+p.name+'. Is this available?')};quantity.addEventListener('change',update);update();article.append(a);list.append(article);}
+ }).catch(()=>{status.textContent='Please contact Andrea to check current availability.'});
+}
+</script>
+<style>.catalogue-items{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}.catalogue-product{border:1px solid #ddd;padding:18px;display:grid;gap:12px}.catalogue-product img{width:100%;height:230px;object-fit:cover}.catalogue-product select{padding:8px}.catalogue-product h3{margin:0}.catalogue-product .sales-cta{background:#455344;color:white}</style>
