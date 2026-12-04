@@ -1,0 +1,217 @@
+export const sales = [
+  {
+    "route": "winter-wreaths",
+    "title": "Handmade Winter Wreaths in Newent | My Sweet Pea Flowers",
+    "description": "Order a handmade winter wreath from My Sweet Pea Flowers near Newent, Gloucestershire. Ask Andrea about available designs, prices and collection.",
+    "h1": "Winter wreaths",
+    "intro": "Bring a little of the outdoors to your door with a handmade winter wreath. Andrea has been busy making wreaths this season, and each order is an opportunity to choose something that suits your home.",
+    "sections": [
+      {
+        "heading": "Choose your winter wreath",
+        "text": "Ask to see the wreaths currently available. If you have a particular door size, colour preference or natural style in mind, tell Andrea when you get in touch. Prices and exact designs are confirmed before you place an order."
+      },
+      {
+        "heading": "How to order",
+        "text": "Send a WhatsApp message asking for photographs and prices, choose your preferred wreath and agree collection or any available delivery directly with Andrea. Please do not travel to the farm without arranging your visit."
+      },
+      {
+        "heading": "Seasonal decoration",
+        "text": "A winter wreath can add texture and interest to an entrance throughout the colder months. For care advice, ask about the materials in your chosen design and whether it is suitable for a sheltered outdoor position."
+      }
+    ],
+    "cta": "Ask about winter wreaths",
+    "link": "https://wa.me/447944495425?text=I%20am%20interested%20in%20buying%20a%20winter%20wreath.%20Could%20you%20send%20me%20photos%2C%20prices%20and%20collection%20details%3F"
+  },
+  {
+    "route": "sweet-pea-flowers",
+    "title": "Fresh Cut Sweet Peas in Newent | My Sweet Pea Flowers",
+    "description": "Buy fragrant seasonal sweet peas from our specialist British flower farm near Newent. Ask about available bunches, colours and farm collection.",
+    "image": "/images/2026/01/sweet-peas-5-1024x683.jpg",
+    "h1": "Fresh cut sweet peas",
+    "intro": "Sweet peas are at the heart of My Sweet Pea Flowers. Our family-run farm near Newent grows traditional country garden flowers, including fragrant sweet peas chosen for character and natural beauty.",
+    "sections": [
+      {
+        "heading": "Buying sweet peas",
+        "text": "Ask what is flowering before you order. Availability changes with the season and weather; we can discuss colours and the quantity you need for a home arrangement, gift or event."
+      },
+      {
+        "heading": "For florists and special occasions",
+        "text": "If you need stems for a larger arrangement or an event, contact us in advance with your date and approximate requirements. Our flowers are seasonal rather than available year-round."
+      },
+      {
+        "heading": "Looking after your flowers",
+        "text": "Use a clean vase, remove foliage below the waterline, refresh the water and keep flowers away from direct heat. See our flower journal for practical care advice."
+      }
+    ],
+    "cta": "Ask about sweet peas",
+    "link": "https://wa.me/447944495425?text=I%20would%20like%20to%20buy%20fresh%20sweet%20peas.%20What%20is%20available%3F"
+  },
+  {
+    "route": "british-grown-flowers",
+    "title": "British-Grown Flowers in Gloucestershire | My Sweet Pea Flowers",
+    "description": "Discover seasonal British cut flowers grown near Newent for bouquets, DIY arrangements and professional florists.",
+    "image": "/images/2026/01/sweet-peas-3-1024x684.jpg",
+    "h1": "British-grown flowers",
+    "intro": "At Top Barn, our flowers are grown with the seasons, for people who appreciate the scent and character of traditional country garden blooms.",
+    "sections": [
+      {
+        "heading": "From farm to vase",
+        "text": "Our collection-led approach means you can arrange to collect flowers directly from the farm. The flowers available depend on the weather and the growing season, so please contact us before planning a visit."
+      },
+      {
+        "heading": "Choose the right flowers",
+        "text": "For a gift or home arrangement, start with our hand-tied bouquets. For a creative project or event, loose flower buckets offer flexibility. Florists can discuss requirements and stem availability in advance."
+      },
+      {
+        "heading": "Why seasonal matters",
+        "text": "Working with flowers that are naturally in bloom means being flexible about varieties and colours. Rather than promising an identical arrangement in every month, we work with what is available."
+      }
+    ],
+    "cta": "Ask what is growing",
+    "link": "https://wa.me/447944495425?text=I%20would%20like%20to%20know%20what%20British-grown%20flowers%20are%20available."
+  },
+  {
+    "route": "diy-wedding-flowers",
+    "title": "DIY Wedding Flowers in Gloucestershire | My Sweet Pea Flowers",
+    "description": "Plan your DIY wedding flowers with seasonal flower buckets from our Newent farm. Discuss your date, colours and collection requirements.",
+    "image": "/images/2026/01/1-1-1024x768.jpg",
+    "h1": "DIY wedding flowers",
+    "intro": "If you love the look of natural, seasonal wedding flowers and want to arrange them yourself, our loose flower buckets offer a practical way to buy fresh flowers and foliage.",
+    "sections": [
+      {
+        "heading": "Choose your buckets",
+        "text": "Our existing bucket sizes are small £45, medium £65 and large £85, subject to availability. For three or more buckets, contact us for a quotation. Tell us about the number and size of arrangements you intend to make."
+      },
+      {
+        "heading": "Plan your wedding date",
+        "text": "Share your date, colour preferences and approximate quantities early. Seasonal varieties cannot be guaranteed, so allow room for alternatives and plan collection with enough time for conditioning and arranging."
+      },
+      {
+        "heading": "What we supply",
+        "text": "We supply loose flowers for you or your florist to arrange. We do not promise on-the-day installation or wedding styling. Ask about availability before committing to your design."
+      }
+    ],
+    "cta": "Discuss your wedding flowers",
+    "link": "https://wa.me/447944495425?text=I%20am%20planning%20DIY%20wedding%20flowers.%20Can%20we%20discuss%20my%20date%20and%20flower%20bucket%20requirements%3F"
+  },
+  {
+    "route": "wholesale-flowers",
+    "title": "Wholesale British Flowers for Florists | My Sweet Pea Flowers",
+    "description": "Enquire about seasonal British cut flowers for professional florists and shops, grown at our Newent flower farm.",
+    "image": "/images/2026/01/sweet-peas-1024x683.jpg",
+    "h1": "Flowers for professional florists",
+    "intro": "My Sweet Pea Flowers supplies seasonal stems to florists, floral designers and shops looking for locally grown British flowers with country garden character.",
+    "sections": [
+      {
+        "heading": "Trade enquiries",
+        "text": "Tell us your business name, preferred collection date, quantities and any colour or stem requirements. We can discuss what is in season and whether we can meet your needs before you place an order."
+      },
+      {
+        "heading": "Wedding and event supply",
+        "text": "For a specific event, get in touch in advance. Our role is growing and supplying flowers; your team can condition and arrange them to suit the design."
+      },
+      {
+        "heading": "Seasonal availability",
+        "text": "We grow with the seasons and cannot promise every variety throughout the year. Contact us to discuss one-off orders or repeat requirements. Trade prices and quantities are agreed directly."
+      }
+    ],
+    "cta": "Enquire about trade flowers",
+    "link": "https://wa.me/447944495425?text=I%20am%20a%20florist%20interested%20in%20your%20seasonal%20British%20flower%20supply."
+  },
+  {
+    "route": "seasonal-flowers",
+    "title": "Seasonal British Cut Flowers: Availability | My Sweet Pea Flowers",
+    "description": "Explore the British flower growing seasons and ask about current availability at our Newent flower farm.",
+    "image": "/images/2026/01/flowers-1-1024x678.jpg",
+    "h1": "Seasonal flower availability",
+    "intro": "Flowers change through the year. Our farm-grown flowers are chosen for their natural character, scent and seasonal beauty, and availability depends on the growing conditions.",
+    "sections": [
+      {
+        "heading": "Spring",
+        "text": "Spring may bring early flowering varieties as the weather warms. Ask us what is ready before you order; we do not publish a guaranteed stock calendar."
+      },
+      {
+        "heading": "Summer",
+        "text": "Summer is a natural time to look for sweet peas and a wider range of country garden blooms. Timing varies with weather, planting and the variety grown."
+      },
+      {
+        "heading": "Autumn and winter",
+        "text": "Later in the year the range of fresh flowers changes. In winter, ask about Andrea’s handmade winter wreaths. Fresh stems and wreaths are separate seasonal products; contact us for current availability."
+      }
+    ],
+    "cta": "Ask about this season",
+    "link": "https://wa.me/447944495425?text=What%20flowers%20or%20winter%20wreaths%20are%20currently%20available%3F"
+  },
+  {
+    "route": "gift-flowers",
+    "title": "Gift Flower Bouquets in Newent | My Sweet Pea Flowers",
+    "description": "Order a thoughtfully wrapped seasonal gift bouquet from My Sweet Pea Flowers. Ask about collection or available delivery.",
+    "image": "/images/2026/01/e4f49b7f-6447-4519-aa25-2ee352c323c5-768x1024.jpg",
+    "h1": "Gift flowers",
+    "intro": "A hand-tied bouquet of seasonal flowers makes a thoughtful way to say thank you, show appreciation or simply brighten someone's home.",
+    "sections": [
+      {
+        "heading": "Choose a gift bouquet",
+        "text": "Our existing gift bouquet is £35 and includes thoughtful wrapping, with an optional message card. The flowers change with the season, so ask about current availability and any colour preferences."
+      },
+      {
+        "heading": "Collection or delivery",
+        "text": "The farm usually works by collection, but the existing gift bouquet option offers delivery. Please confirm the delivery address, charge and availability before ordering."
+      },
+      {
+        "heading": "Order your flowers",
+        "text": "If you would prefer a smaller bouquet for collection, see our standard £20 bouquet. For a gift bouquet, use the existing purchase link or contact Andrea with your questions."
+      }
+    ],
+    "cta": "Buy a gift bouquet",
+    "link": "https://pay.sumup.com/b2c/QQJ6YXMB"
+  },
+  {
+    "route": "flowers-for-sale-newent",
+    "title": "Flowers for Sale in Newent | My Sweet Pea Flowers",
+    "description": "Buy seasonal flowers, hand-tied bouquets and DIY flower buckets directly from our farm near Newent, Gloucestershire.",
+    "image": "/images/2026/01/sweet-peas-7-1024x683.jpg",
+    "h1": "Flowers for sale in Newent",
+    "intro": "Looking for flowers to buy in Newent? My Sweet Pea Flowers grows seasonal British flowers at Top Barn, Great Boulsdon Farm, a short distance outside the town.",
+    "sections": [
+      {
+        "heading": "Buy flowers direct",
+        "text": "Choose from hand-tied bouquets, loose flower buckets or seasonal sweet peas. Gift bouquets and winter wreaths are separate options. Ask what is available and arrange your order before visiting."
+      },
+      {
+        "heading": "Collect from the farm",
+        "text": "Our collection address is Top Barn, Great Boulsdon Farm, Newent, GL18 1JJ. Please arrange collection directly rather than assuming a walk-in shop is open."
+      },
+      {
+        "heading": "Which flowers should you buy?",
+        "text": "A bouquet is ready to display, while a bucket is suitable for arranging flowers yourself. Florists can enquire about seasonal stems. If you are unsure, tell us what you are looking for."
+      }
+    ],
+    "cta": "Order flowers in Newent",
+    "link": "https://wa.me/447944495425?text=I%20am%20looking%20for%20flowers%20for%20sale%20in%20Newent.%20What%20is%20available%3F"
+  },
+  {
+    "route": "flowers-for-sale-gloucester",
+    "title": "Flowers for Sale near Gloucester | My Sweet Pea Flowers",
+    "description": "Find seasonal British flowers for sale near Gloucester, with arranged collection from our Newent flower farm.",
+    "image": "/images/2026/01/sweet-peas-3-1024x684.jpg",
+    "h1": "Flowers for sale near Gloucester",
+    "intro": "If you are looking for locally grown flowers near Gloucester, our flower farm at Newent offers seasonal bouquets and loose flowers for arranged collection.",
+    "sections": [
+      {
+        "heading": "Buying for your home or an event",
+        "text": "Choose a hand-tied bouquet for your home, a gift bouquet for someone special or flower buckets for your own arrangements. For weddings and larger events, contact us with your date."
+      },
+      {
+        "heading": "Plan your collection",
+        "text": "We are based at Top Barn, Great Boulsdon Farm, Newent, GL18 1JJ, not a shop in Gloucester city centre. Confirm availability and collection arrangements before making the journey."
+      },
+      {
+        "heading": "Delivery enquiries",
+        "text": "Most flowers are collected from the farm. If you need delivery, ask us about the gift bouquet option and whether your address can be accommodated. We do not promise city-wide delivery."
+      }
+    ],
+    "cta": "Ask about flowers near Gloucester",
+    "link": "https://wa.me/447944495425?text=I%20am%20near%20Gloucester%20and%20interested%20in%20buying%20flowers.%20What%20is%20available%3F"
+  }
+];
