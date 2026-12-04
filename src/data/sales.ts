@@ -20,16 +20,13 @@ export const sales = [
       }
     ],
     "cta": "Ask about winter wreaths",
-    "link": "https://wa.me/447944495425?text=I%20am%20interested%20in%20buying%20a%20winter%20wreath.%20Could%20you%20send%20me%20photos%2C%20prices%20and%20collection%20details%3F",
-    "detailImage": "/images/2026/01/14-768x768.jpg",
-    "detailAlt": "Sorting sweet peas into buckets",
-    "layout": "winter"
+    "link": "https://wa.me/447944495425?text=I%20am%20interested%20in%20buying%20a%20winter%20wreath.%20Could%20you%20send%20me%20photos%2C%20prices%20and%20collection%20details%3F"
   },
   {
     "route": "sweet-pea-flowers",
     "title": "Fresh Cut Sweet Peas in Newent | My Sweet Pea Flowers",
     "description": "Buy fragrant seasonal sweet peas from our specialist British flower farm near Newent. Ask about available bunches, colours and farm collection.",
-    "image": "/images/2026/01/11-1024x768.jpg",
+    "image": "/images/2026/01/sweet-peas-5-1024x683.jpg",
     "h1": "Fresh cut sweet peas",
     "intro": "Sweet peas are at the heart of My Sweet Pea Flowers. Our family-run farm near Newent grows traditional country garden flowers, including fragrant sweet peas chosen for character and natural beauty.",
     "sections": [
@@ -47,16 +44,13 @@ export const sales = [
       }
     ],
     "cta": "Ask about sweet peas",
-    "link": "https://wa.me/447944495425?text=I%20would%20like%20to%20buy%20fresh%20sweet%20peas.%20What%20is%20available%3F",
-    "detailImage": "/images/2026/01/3-1-768x1024.jpg",
-    "detailAlt": "Pink, cream and purple sweet peas",
-    "layout": "growing"
+    "link": "https://wa.me/447944495425?text=I%20would%20like%20to%20buy%20fresh%20sweet%20peas.%20What%20is%20available%3F"
   },
   {
     "route": "british-grown-flowers",
     "title": "British-Grown Flowers in Gloucestershire | My Sweet Pea Flowers",
     "description": "Discover seasonal British cut flowers grown near Newent for bouquets, DIY arrangements and professional florists.",
-    "image": "/images/2026/01/4-1024x1024.jpg",
+    "image": "/images/2026/01/sweet-peas-3-1024x684.jpg",
     "h1": "British-grown flowers",
     "intro": "At Top Barn, our flowers are grown with the seasons, for people who appreciate the scent and character of traditional country garden blooms.",
     "sections": [
@@ -74,10 +68,7 @@ export const sales = [
       }
     ],
     "cta": "Ask what is growing",
-    "link": "https://wa.me/447944495425?text=I%20would%20like%20to%20know%20what%20British-grown%20flowers%20are%20available.",
-    "detailImage": "/images/2026/01/5-1-768x1024.jpg",
-    "detailAlt": "Orange and blue seasonal blooms",
-    "layout": "growing"
+    "link": "https://wa.me/447944495425?text=I%20would%20like%20to%20know%20what%20British-grown%20flowers%20are%20available."
   },
   {
     "route": "diy-wedding-flowers",
@@ -101,16 +92,13 @@ export const sales = [
       }
     ],
     "cta": "Discuss your wedding flowers",
-    "link": "https://wa.me/447944495425?text=I%20am%20planning%20DIY%20wedding%20flowers.%20Can%20we%20discuss%20my%20date%20and%20flower%20bucket%20requirements%3F",
-    "detailImage": "/images/2026/01/8-768x768.jpg",
-    "detailAlt": "Small flower bouquets with ribbons",
-    "layout": "event"
+    "link": "https://wa.me/447944495425?text=I%20am%20planning%20DIY%20wedding%20flowers.%20Can%20we%20discuss%20my%20date%20and%20flower%20bucket%20requirements%3F"
   },
   {
     "route": "wholesale-flowers",
     "title": "Wholesale British Flowers for Florists | My Sweet Pea Flowers",
     "description": "Enquire about seasonal British cut flowers for professional florists and shops, grown at our Newent flower farm.",
-    "image": "/images/2026/01/dcf134e7-9b4f-4ab2-9f7f-e4be7bbd1900-1152x1536.jpg",
+    "image": "/images/2026/01/sweet-peas-1024x683.jpg",
     "h1": "Flowers for professional florists",
     "intro": "My Sweet Pea Flowers supplies seasonal stems to florists, floral designers and shops looking for locally grown British flowers with country garden character.",
     "sections": [
@@ -128,16 +116,13 @@ export const sales = [
       }
     ],
     "cta": "Enquire about trade flowers",
-    "link": "https://wa.me/447944495425?text=I%20am%20a%20florist%20interested%20in%20your%20seasonal%20British%20flower%20supply.",
-    "detailImage": "/images/2026/01/02066ca1-26a6-4410-a934-83da08442f69-768x1024.jpg",
-    "detailAlt": "Buckets of blue and mixed flowers",
-    "layout": "trade"
+    "link": "https://wa.me/447944495425?text=I%20am%20a%20florist%20interested%20in%20your%20seasonal%20British%20flower%20supply."
   },
   {
     "route": "seasonal-flowers",
     "title": "Seasonal British Cut Flowers: Availability | My Sweet Pea Flowers",
     "description": "Explore the British flower growing seasons and ask about current availability at our Newent flower farm.",
-    "image": "/images/2026/01/18-1024x1024.jpg",
+    "image": "/images/2026/01/flowers-1-1024x678.jpg",
     "h1": "Seasonal flower availability",
     "intro": "Flowers change through the year. Our farm-grown flowers are chosen for their natural character, scent and seasonal beauty, and availability depends on the growing conditions.",
     "sections": [
@@ -155,16 +140,13 @@ export const sales = [
       }
     ],
     "cta": "Ask about this season",
-    "link": "https://wa.me/447944495425?text=What%20flowers%20or%20winter%20wreaths%20are%20currently%20available%3F",
-    "detailImage": "/images/2026/01/c8b28eae-b358-4762-9769-a7093adcab2d-768x1024.jpg",
-    "detailAlt": "Tending sweet peas in a greenhouse",
-    "layout": "growing"
+    "link": "https://wa.me/447944495425?text=What%20flowers%20or%20winter%20wreaths%20are%20currently%20available%3F"
   },
   {
     "route": "gift-flowers",
     "title": "Gift Flower Bouquets in Newent | My Sweet Pea Flowers",
     "description": "Order a thoughtfully wrapped seasonal gift bouquet from My Sweet Pea Flowers. Ask about collection or available delivery.",
-    "image": "/images/2026/01/e4f49b7f-6447-4519-aa25-2ee352c323c5-1152x1536.jpg",
+    "image": "/images/2026/01/e4f49b7f-6447-4519-aa25-2ee352c323c5-768x1024.jpg",
     "h1": "Gift flowers",
     "intro": "A hand-tied bouquet of seasonal flowers makes a thoughtful way to say thank you, show appreciation or simply brighten someone's home.",
     "sections": [
@@ -182,16 +164,13 @@ export const sales = [
       }
     ],
     "cta": "Buy a gift bouquet",
-    "link": "https://pay.sumup.com/b2c/QQJ6YXMB",
-    "detailImage": "/images/2026/01/3-768x768.jpg",
-    "detailAlt": "Grower holding pink sweet peas",
-    "layout": "shop"
+    "link": "https://pay.sumup.com/b2c/QQJ6YXMB"
   },
   {
     "route": "flowers-for-sale-newent",
     "title": "Flowers for Sale in Newent | My Sweet Pea Flowers",
     "description": "Buy seasonal flowers, hand-tied bouquets and DIY flower buckets directly from our farm near Newent, Gloucestershire.",
-    "image": "/images/2026/01/4-1-1024x768.jpg",
+    "image": "/images/2026/01/sweet-peas-7-1024x683.jpg",
     "h1": "Flowers for sale in Newent",
     "intro": "Looking for flowers to buy in Newent? My Sweet Pea Flowers grows seasonal British flowers at Top Barn, Great Boulsdon Farm, a short distance outside the town.",
     "sections": [
@@ -209,16 +188,13 @@ export const sales = [
       }
     ],
     "cta": "Order flowers in Newent",
-    "link": "https://wa.me/447944495425?text=I%20am%20looking%20for%20flowers%20for%20sale%20in%20Newent.%20What%20is%20available%3F",
-    "detailImage": "/images/2026/01/14-768x768.jpg",
-    "detailAlt": "Sorting freshly cut sweet peas",
-    "layout": "local"
+    "link": "https://wa.me/447944495425?text=I%20am%20looking%20for%20flowers%20for%20sale%20in%20Newent.%20What%20is%20available%3F"
   },
   {
     "route": "flowers-for-sale-gloucester",
     "title": "Flowers for Sale near Gloucester | My Sweet Pea Flowers",
     "description": "Find seasonal British flowers for sale near Gloucester, with arranged collection from our Newent flower farm.",
-    "image": "/images/2026/01/2-1024x1024.jpg",
+    "image": "/images/2026/01/sweet-peas-3-1024x684.jpg",
     "h1": "Flowers for sale near Gloucester",
     "intro": "If you are looking for locally grown flowers near Gloucester, our flower farm at Newent offers seasonal bouquets and loose flowers for arranged collection.",
     "sections": [
@@ -236,16 +212,13 @@ export const sales = [
       }
     ],
     "cta": "Ask about flowers near Gloucester",
-    "link": "https://wa.me/447944495425?text=I%20am%20near%20Gloucester%20and%20interested%20in%20buying%20flowers.%20What%20is%20available%3F",
-    "detailImage": "/images/2026/01/1-1-768x576.jpg",
-    "detailAlt": "Buckets of colourful seasonal flowers",
-    "layout": "local"
+    "link": "https://wa.me/447944495425?text=I%20am%20near%20Gloucester%20and%20interested%20in%20buying%20flowers.%20What%20is%20available%3F"
   },
   {
     "route": "flowers-for-sale-forest-of-dean",
     "title": "Flowers for Sale near the Forest of Dean | My Sweet Pea Flowers",
     "description": "Flowers for Sale near the Forest of Dean from our Newent farm. Ask about seasonal bouquets, sweet peas, flower buckets and collection.",
-    "image": "/images/2026/01/5-1-1152x1536.jpg",
+    "image": "/images/2026/01/sweet-peas-3-1024x684.jpg",
     "h1": "Flowers for Sale near the Forest of Dean",
     "intro": "For customers in the Forest of Dean who prefer locally grown blooms to a standard shop bouquet, our Newent farm offers pre-arranged collection.",
     "sections": [
@@ -263,16 +236,13 @@ export const sales = [
       }
     ],
     "cta": "Ask about available flowers",
-    "link": "https://wa.me/447944495425?text=I%20am%20interested%20in%20buying%20flowers.%20I%20found%20your%20Flowers%20for%20Sale%20near%20the%20Forest%20of%20Dean%20page.%20What%20is%20available%3F",
-    "detailImage": "/images/2026/01/4-768x768.jpg",
-    "detailAlt": "Flowering rows at the farm",
-    "layout": "local"
+    "link": "https://wa.me/447944495425?text=I%20am%20interested%20in%20buying%20flowers.%20I%20found%20your%20Flowers%20for%20Sale%20near%20the%20Forest%20of%20Dean%20page.%20What%20is%20available%3F"
   },
   {
     "route": "flowers-for-sale-ross-on-wye",
     "title": "Flowers for Sale near Ross-on-Wye | My Sweet Pea Flowers",
     "description": "Flowers for Sale near Ross-on-Wye from our Newent farm. Ask about seasonal bouquets, sweet peas, flower buckets and collection.",
-    "image": "/images/2026/01/6-1-1152x1536.jpg",
+    "image": "/images/2026/01/sweet-peas-3-1024x684.jpg",
     "h1": "Flowers for Sale near Ross-on-Wye",
     "intro": "Our flower farm near Newent is an option for customers in the Ross-on-Wye area who are looking for seasonal British flowers to collect.",
     "sections": [
@@ -290,16 +260,13 @@ export const sales = [
       }
     ],
     "cta": "Ask about available flowers",
-    "link": "https://wa.me/447944495425?text=I%20am%20interested%20in%20buying%20flowers.%20I%20found%20your%20Flowers%20for%20Sale%20near%20Ross-on-Wye%20page.%20What%20is%20available%3F",
-    "detailImage": "/images/2026/01/e112c9e6-5d61-4d1e-855d-6fbe53e310c7-768x1024.jpg",
-    "detailAlt": "Colourful cut flowers with white daisies",
-    "layout": "local"
+    "link": "https://wa.me/447944495425?text=I%20am%20interested%20in%20buying%20flowers.%20I%20found%20your%20Flowers%20for%20Sale%20near%20Ross-on-Wye%20page.%20What%20is%20available%3F"
   },
   {
     "route": "flowers-for-sale-ledbury",
     "title": "Flowers for Sale near Ledbury | My Sweet Pea Flowers",
     "description": "Flowers for Sale near Ledbury from our Newent farm. Ask about seasonal bouquets, sweet peas, flower buckets and collection.",
-    "image": "/images/2026/01/8-1-1152x1536.jpg",
+    "image": "/images/2026/01/sweet-peas-3-1024x684.jpg",
     "h1": "Flowers for Sale near Ledbury",
     "intro": "If you are looking for locally grown flowers near Ledbury, contact our family-run flower farm outside Newent about seasonal availability.",
     "sections": [
@@ -317,10 +284,7 @@ export const sales = [
       }
     ],
     "cta": "Ask about available flowers",
-    "link": "https://wa.me/447944495425?text=I%20am%20interested%20in%20buying%20flowers.%20I%20found%20your%20Flowers%20for%20Sale%20near%20Ledbury%20page.%20What%20is%20available%3F",
-    "detailImage": "/images/2026/01/3-1-768x1024.jpg",
-    "detailAlt": "Pink, purple and white sweet pea blooms",
-    "layout": "local"
+    "link": "https://wa.me/447944495425?text=I%20am%20interested%20in%20buying%20flowers.%20I%20found%20your%20Flowers%20for%20Sale%20near%20Ledbury%20page.%20What%20is%20available%3F"
   },
   {
     "route": "wedding-flowers",
@@ -328,7 +292,7 @@ export const sales = [
     "description": "Seasonal British wedding flowers grown near Newent. Andrea can discuss your wedding arrangements and the flowers available for your date.",
     "h1": "Wedding Flowers in Gloucestershire",
     "intro": "Seasonal British wedding flowers grown near Newent. Andrea can discuss your wedding arrangements and the flowers available for your date.",
-    "image": "/images/2026/01/8-1024x1024.jpg",
+    "image": "/images/2026/01/sweet-peas-5-1024x683.jpg",
     "sections": [
       {
         "heading": "Tell us about your wedding",
@@ -344,10 +308,7 @@ export const sales = [
       }
     ],
     "cta": "Enquire about wedding flowers",
-    "link": "/contact-us/?service=Wedding%20flowers&from=%2Fwedding-flowers%2F#enquiry",
-    "detailImage": "/images/2026/01/6-768x768.jpg",
-    "detailAlt": "Rustic wedding welcome display with flowers",
-    "layout": "event"
+    "link": "/contact-us/?service=Wedding%20flowers&from=%2Fwedding-flowers%2F#enquiry"
   },
   {
     "route": "event-flowers",
@@ -355,7 +316,7 @@ export const sales = [
     "description": "Bring seasonal British flowers to your dinner, gathering, workshop or special occasion.",
     "h1": "Event Flowers in Gloucestershire",
     "intro": "Bring seasonal British flowers to your dinner, gathering, workshop or special occasion.",
-    "image": "/images/2026/01/7-1024x1024.jpg",
+    "image": "/images/2026/01/sweet-peas-5-1024x683.jpg",
     "sections": [
       {
         "heading": "Flowers for tables and gatherings",
@@ -371,10 +332,7 @@ export const sales = [
       }
     ],
     "cta": "Enquire about event flowers",
-    "link": "/contact-us/?service=Event%20flowers&from=%2Fevent-flowers%2F#enquiry",
-    "detailImage": "/images/2026/01/5-768x768.jpg",
-    "detailAlt": "Blue flowers displayed in green wellington boots",
-    "layout": "event"
+    "link": "/contact-us/?service=Event%20flowers&from=%2Fevent-flowers%2F#enquiry"
   },
   {
     "route": "table-flowers",
@@ -382,7 +340,7 @@ export const sales = [
     "description": "Bring natural colour to your table with British-grown flowers for dinners, small gatherings and special occasions.",
     "h1": "Table flowers",
     "intro": "Bring natural colour to your table with British-grown flowers for dinners, small gatherings and special occasions.",
-    "image": "/images/2026/01/e112c9e6-5d61-4d1e-855d-6fbe53e310c7-1152x1536.jpg",
+    "image": "/images/2026/01/sweet-peas-5-1024x683.jpg",
     "sections": [
       {
         "heading": "Choosing table flowers",
@@ -398,10 +356,7 @@ export const sales = [
       }
     ],
     "cta": "Discuss your flowers",
-    "link": "https://wa.me/447944495425?text=Hello%20Andrea%2C%20I%20would%20like%20to%20ask%20about%20table%20flowers.",
-    "detailImage": "/images/2026/01/2-768x768.jpg",
-    "detailAlt": "Mixed bright pink and orange cut flowers",
-    "layout": "event"
+    "link": "https://wa.me/447944495425?text=Hello%20Andrea%2C%20I%20would%20like%20to%20ask%20about%20table%20flowers."
   },
   {
     "route": "business-flowers",
@@ -409,7 +364,7 @@ export const sales = [
     "description": "Local businesses looking for seasonal flowers can enquire about fresh bouquets or loose stems from our Newent farm.",
     "h1": "Business flowers",
     "intro": "Local businesses looking for seasonal flowers can enquire about fresh bouquets or loose stems from our Newent farm.",
-    "image": "/images/2026/01/02066ca1-26a6-4410-a934-83da08442f69-1152x1536.jpg",
+    "image": "/images/2026/01/sweet-peas-5-1024x683.jpg",
     "sections": [
       {
         "heading": "Flowers for your premises",
@@ -425,10 +380,7 @@ export const sales = [
       }
     ],
     "cta": "Discuss your flowers",
-    "link": "https://wa.me/447944495425?text=Hello%20Andrea%2C%20I%20would%20like%20to%20ask%20about%20business%20flowers.",
-    "detailImage": "/images/2026/01/dcf134e7-9b4f-4ab2-9f7f-e4be7bbd1900-768x1024.jpg",
-    "detailAlt": "Blue and purple cut flower stems",
-    "layout": "trade"
+    "link": "https://wa.me/447944495425?text=Hello%20Andrea%2C%20I%20would%20like%20to%20ask%20about%20business%20flowers."
   },
   {
     "route": "flower-subscriptions",
@@ -436,7 +388,7 @@ export const sales = [
     "description": "Enjoy seasonal flowers more often by asking about repeat bouquet orders from My Sweet Pea Flowers.",
     "h1": "Regular seasonal flowers",
     "intro": "Enjoy seasonal flowers more often by asking about repeat bouquet orders from My Sweet Pea Flowers.",
-    "image": "/images/2026/01/3-1024x1024.jpg",
+    "image": "/images/2026/01/sweet-peas-5-1024x683.jpg",
     "sections": [
       {
         "heading": "Discuss a regular bouquet",
@@ -452,10 +404,7 @@ export const sales = [
       }
     ],
     "cta": "Discuss your flowers",
-    "link": "https://wa.me/447944495425?text=Hello%20Andrea%2C%20I%20would%20like%20to%20ask%20about%20regular%20seasonal%20flowers.",
-    "detailImage": "/images/2026/01/4-1-768x576.jpg",
-    "detailAlt": "Buckets of sweet peas on a table",
-    "layout": "shop"
+    "link": "https://wa.me/447944495425?text=Hello%20Andrea%2C%20I%20would%20like%20to%20ask%20about%20regular%20seasonal%20flowers."
   },
   {
     "route": "sympathy-flowers",
@@ -463,7 +412,7 @@ export const sales = [
     "description": "A thoughtfully chosen bouquet can express care and support. Ask Andrea about seasonal flowers for a personal gesture of sympathy.",
     "h1": "Sympathy flowers",
     "intro": "A thoughtfully chosen bouquet can express care and support. Ask Andrea about seasonal flowers for a personal gesture of sympathy.",
-    "image": "/images/2026/01/sweet-peas-4-768x1154.jpg",
+    "image": "/images/2026/01/sweet-peas-5-1024x683.jpg",
     "sections": [
       {
         "heading": "A personal arrangement",
@@ -479,10 +428,7 @@ export const sales = [
       }
     ],
     "cta": "Discuss your flowers",
-    "link": "https://wa.me/447944495425?text=Hello%20Andrea%2C%20I%20would%20like%20to%20ask%20about%20sympathy%20flowers.",
-    "detailImage": "/images/2026/01/11-768x576.jpg",
-    "detailAlt": "Pink, purple and cream sweet peas",
-    "layout": "shop"
+    "link": "https://wa.me/447944495425?text=Hello%20Andrea%2C%20I%20would%20like%20to%20ask%20about%20sympathy%20flowers."
   },
   {
     "route": "bespoke-flower-arrangements",
@@ -490,7 +436,7 @@ export const sales = [
     "description": "Tell Andrea about your occasion and the style of seasonal flowers you would like. Each enquiry starts with the flowers available and your preferences.",
     "h1": "Bespoke flower arrangements",
     "intro": "Tell Andrea about your occasion and the style of seasonal flowers you would like. Each enquiry starts with the flowers available and your preferences.",
-    "image": "/images/2026/01/1-1024x1024.jpg",
+    "image": "/images/2026/01/sweet-peas-5-1024x683.jpg",
     "sections": [
       {
         "heading": "Choose your style",
@@ -506,9 +452,6 @@ export const sales = [
       }
     ],
     "cta": "Discuss your flowers",
-    "link": "https://wa.me/447944495425?text=Hello%20Andrea%2C%20I%20would%20like%20to%20ask%20about%20bespoke%20flower%20arrangements.",
-    "detailImage": "/images/2026/01/e4f49b7f-6447-4519-aa25-2ee352c323c5-768x1024.jpg",
-    "detailAlt": "Hand-tied bouquets wrapped in paper",
-    "layout": "event"
+    "link": "https://wa.me/447944495425?text=Hello%20Andrea%2C%20I%20would%20like%20to%20ask%20about%20bespoke%20flower%20arrangements."
   }
 ];

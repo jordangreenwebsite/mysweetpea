@@ -7,11 +7,7 @@ export const journal = [
     "body": "If you want sweet peas for an event, ask the grower well ahead of the date. A calendar is a guide rather than a promise of supply.",
     "tip": "Choose a flexible colour palette and consider other seasonal flowers if your date falls outside the crop. Ask us what is flowering at Top Barn before travelling.",
     "related": "/sweet-pea-flowers/",
-    "source": "https://flowerpoweruk.com/flowers/sweet-pea/",
-    "image": "/images/2026/01/11-1024x768.jpg",
-    "imageAlt": "Pink, purple and cream sweet peas",
-    "practicalHeading": "Check your date before ordering",
-    "practical": "For a June wedding, contact the grower in spring rather than assuming the crop will be ready. Ask whether the flowers are grown under cover, which colours are expected and what substitutes would work with your palette. If scent is the priority, say so. A date-specific availability check is more useful than a national flowering calendar."
+    "source": "https://flowerpoweruk.com/flowers/sweet-pea/"
   },
   {
     "route": "flower-journal/cut-sweet-pea-care",
@@ -21,11 +17,7 @@ export const journal = [
     "body": "Start with a clean vase, fresh water and flower food according to the packet. Remove leaves below the waterline and trim the stems with clean scissors.",
     "tip": "Keep the vase away from direct sunshine, radiators and ripening fruit. Refresh the water regularly and remove wilting stems. Vase life depends on the variety and conditions.",
     "related": "/sweet-pea-flowers/",
-    "source": "https://www.rhs.org.uk/plants/for-places/cut-flowers-conditioning",
-    "image": "/images/2026/01/14-768x768.jpg",
-    "imageAlt": "Freshly cut sweet peas being sorted into buckets",
-    "practicalHeading": "A simple vase routine",
-    "practical": "Wash the vase before filling it. Check the water each morning and replace it if cloudy. Remove fading stems rather than leaving them in the arrangement. Sweet pea stems can be short, so choose a vessel that supports them without forcing the flowers together. If they arrive wrapped, follow the grower's instructions first."
+    "source": "https://www.rhs.org.uk/plants/for-places/cut-flowers-conditioning"
   },
   {
     "route": "flower-journal/diy-wedding-flower-quantities",
@@ -35,11 +27,7 @@ export const journal = [
     "body": "List bouquets, table arrangements and any other displays. For each, note the vessel size and whether you want a loose or full design. Make one practice arrangement to estimate how many focal flowers, supporting flowers and foliage it takes.",
     "tip": "Multiply your practice quantities by the number of arrangements and allow a sensible reserve for damaged stems and variations in size. Share your list and date with your grower before ordering buckets.",
     "related": "/diy-wedding-flowers/",
-    "source": "",
-    "image": "/images/2026/01/1-1-1024x768.jpg",
-    "imageAlt": "Buckets of colourful cut flowers",
-    "practicalHeading": "Work through a real example",
-    "practical": "For six tables with three bud vases each, you need eighteen vases. If a test vase uses three stems, that is 54 stems before allowing for breakages or substitutions. Add bouquets and any larger displays separately. This is an example, not a guaranteed bucket yield; ask the grower to help translate your list into an order."
+    "source": ""
   },
   {
     "route": "flower-journal/diy-wedding-flower-costs",
@@ -49,11 +37,7 @@ export const journal = [
     "body": "At My Sweet Pea Flowers the listed bucket sizes are £45, £65 and £85, subject to seasonal availability. Three medium buckets would cost £195 at those listed prices, but three or more buckets may be quoted separately.",
     "tip": "Remember to budget for containers, scissors, transport and any help with arranging. Discuss your required quantities before paying, as a bucket is not a guarantee of a particular stem count.",
     "related": "/flower-buckets/",
-    "source": "",
-    "image": "/images/2026/01/8-1024x1024.jpg",
-    "imageAlt": "Small flower bouquets with long ribbons",
-    "practicalHeading": "Make a budget before buying",
-    "practical": "Separate flowers, containers, transport, tools and arranging time. Ask whether foliage is included and whether buckets must be returned. Compare a quote for arranged bouquets with a loose-stem order on the same scope, rather than comparing only the price of the flowers."
+    "source": ""
   },
   {
     "route": "flower-journal/may-seasonal-flowers",
@@ -63,11 +47,7 @@ export const journal = [
     "body": "Late spring can include flowers such as ranunculus and alliums in British gardens, although the timing varies. Do not assume that a specific flower is available on our farm simply because it is commonly in season.",
     "tip": "For a May gift or event, tell your grower your date and preferred colours. Allow alternatives and ask for a confirmed list of current flowers before making arrangements.",
     "related": "/seasonal-flowers/",
-    "source": "",
-    "image": "/images/2026/01/flowers-4-1024x684.jpg",
-    "imageAlt": "White flowers in warm sunlight",
-    "practicalHeading": "Plan around the actual crop",
-    "practical": "For a late-spring occasion, ask about a soft palette rather than requesting an exact variety from a photograph. Ask whether the stems are long enough for your chosen vessels. If your date is fixed, confirm alternatives and a collection time before committing."
+    "source": ""
   },
   {
     "route": "flower-journal/june-seasonal-flowers",
@@ -77,11 +57,7 @@ export const journal = [
     "body": "Sweet peas can start flowering around this part of the year depending on growing conditions. Other summer garden flowers may begin to appear as spring varieties finish.",
     "tip": "For a June event, decide on the feel of your arrangements rather than a fixed list of varieties. Ask about the farm's actual crop and agree collection in advance.",
     "related": "/seasonal-flowers/",
-    "source": "https://flowerpoweruk.com/flowers/sweet-pea/",
-    "image": "/images/2026/01/18-1024x1024.jpg",
-    "imageAlt": "Sweet peas growing inside the greenhouse",
-    "practicalHeading": "A June ordering checklist",
-    "practical": "Tell the farm your event date, approximate quantities, whether scent matters and whether you need arranged flowers or loose stems. Ask when the grower can confirm the crop. If you are preparing the displays yourself, allow time to condition the stems before arranging."
+    "source": "https://flowerpoweruk.com/flowers/sweet-pea/"
   },
   {
     "route": "flower-journal/july-seasonal-flowers",
@@ -91,11 +67,7 @@ export const journal = [
     "body": "Sweet peas are a classic summer flower. Other possible British garden flowers include cosmos and early dahlias, depending on planting and conditions. These are examples, not a promise of stock at Top Barn.",
     "tip": "If buying for a July wedding, arrange transport out of direct sun and have clean buckets ready for conditioning. Check actual availability with the farm before booking.",
     "related": "/seasonal-flowers/",
-    "source": "",
-    "image": "/images/2026/01/5-1-1152x1536.jpg",
-    "imageAlt": "Orange and blue seasonal blooms",
-    "practicalHeading": "Transport in warm weather",
-    "practical": "Bring upright containers and clear a space in your vehicle before collection. Avoid leaving the flowers in a parked car while running other errands. At your destination, place them in clean water away from direct sun and follow the advice for the particular varieties."
+    "source": ""
   },
   {
     "route": "flower-journal/british-vs-imported-flowers",
@@ -105,11 +77,7 @@ export const journal = [
     "body": "Local seasonal flowers can offer unusual garden varieties, fragrance and a direct relationship with the grower. Imported flowers may provide a wider choice outside the British growing season.",
     "tip": "Ask where flowers were grown, how they were transported and what is naturally available for your date. For locally grown flowers at Top Barn, contact us to discuss the season.",
     "related": "/british-grown-flowers/",
-    "source": "",
-    "image": "/images/2026/01/4-1024x1024.jpg",
-    "imageAlt": "Rows of flowers growing at the farm",
-    "practicalHeading": "Questions worth asking your grower",
-    "practical": "Ask what is actually flowering, where the flowers were grown, whether stems are supplied arranged or loose and how collection works. If environmental impact matters to you, ask about growing and transport practices rather than relying on a single label. Buy what suits your date and needs."
+    "source": ""
   },
   {
     "route": "flower-journal/conditioning-cut-flowers",
@@ -119,11 +87,7 @@ export const journal = [
     "body": "Wash buckets and vases, use clean tools, remove foliage that would sit below the water and trim stem ends. Follow flower food instructions where appropriate.",
     "tip": "Keep the stems in water in a suitable cool place before arranging. Different stem types may require different treatment, so check specific advice for unfamiliar flowers.",
     "related": "/flower-buckets/",
-    "source": "https://www.rhs.org.uk/plants/for-places/cut-flowers-conditioning",
-    "image": "/images/2026/01/02066ca1-26a6-4410-a934-83da08442f69-768x1024.jpg",
-    "imageAlt": "Buckets of blue and mixed seasonal cut flowers",
-    "practicalHeading": "Set up before collecting",
-    "practical": "Have clean buckets, sharp scissors, fresh water and a suitable cool space ready. Unwrap the stems carefully and keep different stem types separate if their conditioning needs differ. Do not leave foliage submerged. Ask the grower about any particularly delicate varieties."
+    "source": "https://www.rhs.org.uk/plants/for-places/cut-flowers-conditioning"
   },
   {
     "route": "flower-journal/what-is-a-flower-bucket",
@@ -133,11 +97,7 @@ export const journal = [
     "body": "It can be useful for table arrangements, home flowers and creative projects. Ask your grower about the balance of focal flowers, supporting stems and foliage, and whether the mix suits your plan.",
     "tip": "Prepare clean containers, scissors and a workspace before collection. At Top Barn, our bucket options are collection by arrangement; contact us about quantities and seasonal availability.",
     "related": "/flower-buckets/",
-    "source": "",
-    "image": "/images/2026/01/1-1024x1024.jpg",
-    "imageAlt": "Sunflowers and mixed stems in a bucket",
-    "practicalHeading": "Choose a bucket for the job",
-    "practical": "For a single vase, a ready-made bouquet may be simpler. For a series of small arrangements, loose stems can offer more flexibility. Describe the number and size of your containers, then ask the grower to recommend a suitable quantity. A bucket size is not a universal stem-count measure."
+    "source": ""
   },
   {
     "route": "flower-journal/country-garden-wedding-bouquet",
@@ -147,11 +107,7 @@ export const journal = [
     "body": "Start with conditioned stems, remove low leaves, and choose a few focal flowers. Add supporting stems gradually, rotating the bunch as you work. Keep the arrangement comfortable to hold and avoid forcing delicate stems.",
     "tip": "Tie securely, trim the ends evenly and place in water until needed. Practise ahead of your event and speak to your grower about flowers that are available on your date.",
     "related": "/diy-wedding-flowers/",
-    "source": "",
-    "image": "/images/2026/01/e4f49b7f-6447-4519-aa25-2ee352c323c5-768x1024.jpg",
-    "imageAlt": "Colourful hand-tied bouquets",
-    "practicalHeading": "Try a practice bouquet first",
-    "practical": "Use inexpensive practice stems to check the handle size and how the bouquet looks in photographs. Keep a clean vase ready, protect delicate flowers from crushing, and decide how the finished bouquet will travel. For a wedding, make a realistic plan for who will arrange the flowers and when."
+    "source": ""
   },
   {
     "route": "flower-journal/buying-direct-from-a-flower-farm",
@@ -161,11 +117,7 @@ export const journal = [
     "body": "A farm may work by pre-order and collection rather than operate a high-street shop. Check availability, agree a collection time and explain whether you need an arranged bouquet or loose stems.",
     "tip": "At Top Barn we grow seasonal British flowers near Newent. Contact us before visiting and we can discuss suitable options for a gift, home arrangement or event.",
     "related": "/flowers-for-sale-newent/",
-    "source": "",
-    "image": "/images/2026/01/3-1024x1024.jpg",
-    "imageAlt": "Grower holding freshly cut sweet peas",
-    "practicalHeading": "Before you set off",
-    "practical": "Confirm your order, collection address and appointment. Ask whether the flowers will be wrapped or in a bucket, whether you need to bring a container and what to do with them on arrival home. A working farm may not be open for walk-in purchases."
+    "source": ""
   },
   {
     "route": "flower-journal/winter-wreath-care",
@@ -175,9 +127,7 @@ export const journal = [
     "body": "Check with the maker which materials have been used. A wreath containing natural foliage may benefit from a sheltered, cool outdoor position, but dried and fresh materials have different care needs. Avoid prolonged exposure to strong wind or direct heat, and check that the hanging point is secure.",
     "tip": "Ask Andrea for care advice for your particular design, especially if you intend to hang it indoors or on an exposed door. Confirm current wreath availability before visiting.",
     "related": "/winter-wreaths/",
-    "source": "",
-    "practicalHeading": "Check the hanging position",
-    "practical": "Choose a secure fixing appropriate for the weight of the wreath and the door surface. Ask the maker whether the design contains fresh, dried or mixed materials before misting or watering. Inspect it after windy weather and move it to shelter if the materials are becoming damaged."
+    "source": ""
   },
   {
     "route": "flower-journal/ordering-wedding-flowers",
@@ -187,11 +137,7 @@ export const journal = [
     "body": "Include your date, venue, approximate budget, colour preferences and list of arrangements. Explain who will be responsible for collection, transport, arranging and setup. If you are planning DIY flowers, include the number and sizes of your containers.",
     "tip": "Share inspiration but allow flexibility for weather and seasonal changes. Confirm the scope, final price and arrangements before booking. At Top Barn, Andrea can discuss wedding flowers as well as loose stems for DIY arrangements.",
     "related": "/wedding-flowers/",
-    "source": "",
-    "image": "/images/2026/01/6-1024x1024.jpg",
-    "imageAlt": "Rustic wedding welcome display with flowers",
-    "practicalHeading": "Make one shared wedding brief",
-    "practical": "Prepare a list of arrangements with the number of tables and attendants, alongside a few inspiration images. Tell Andrea which flowers or colours matter most and which are flexible. Agree what is included in the price, who collects or delivers, and whether installation is part of the booking."
+    "source": ""
   },
   {
     "route": "flower-journal/flowers-for-dinner-tables",
@@ -201,11 +147,7 @@ export const journal = [
     "body": "Measure the table and consider the room needed for food, glasses and place settings. For a long table, several small arrangements may be more practical than a single large display. Low flowers can make it easier for guests to talk across the table.",
     "tip": "Decide if you want to arrange the flowers yourself or enquire about prepared arrangements. Tell the grower how many tables you have, your colour preferences and the date before ordering.",
     "related": "/table-flowers/",
-    "source": "",
-    "image": "/images/2026/01/e112c9e6-5d61-4d1e-855d-6fbe53e310c7-768x1024.jpg",
-    "imageAlt": "Mixed cut flowers with white daisies",
-    "practicalHeading": "Measure your table first",
-    "practical": "For a narrow table, try a few low bud vases rather than a wide centrepiece. Leave enough room for serving dishes and check the height from a seated position. Use stable containers and avoid strongly scented flowers close to food if your guests prefer a subtle fragrance."
+    "source": ""
   },
   {
     "route": "flower-journal/collecting-flowers-from-farm",
@@ -215,10 +157,6 @@ export const journal = [
     "body": "Agree the collection time and check whether your flowers will be wrapped or supplied loose in buckets. Bring suitable containers if requested, keep them upright and avoid leaving flowers in a hot vehicle. Go straight to your destination where practical.",
     "tip": "Once home, follow the grower's conditioning advice and use clean containers. At our Newent farm, collection is by arrangement, so please contact us before travelling.",
     "related": "/flowers-for-sale-newent/",
-    "source": "",
-    "image": "/images/2026/01/4-1-1024x768.jpg",
-    "imageAlt": "Buckets of sweet peas on a table",
-    "practicalHeading": "Prepare a collection kit",
-    "practical": "Bring a clean container if requested, a towel to protect the vehicle and a way to secure upright buckets. Avoid putting heavy luggage against the flowers. Check the collection time with Andrea, then plan to take the stems straight to their destination."
+    "source": ""
   }
 ];
