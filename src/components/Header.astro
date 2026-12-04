@@ -15,4 +15,26 @@ document.addEventListener('focusin',e=>{if(e.target instanceof Node){const targe
 nav?.querySelectorAll('a').forEach(a=>a.addEventListener('click',close));
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){const active=groups.find(d=>d.open);if(active){closeGroups();active.querySelector('summary')?.focus()}else{close();if(button?.offsetParent)button.focus()}}});
 matchMedia('(min-width:1024px)').addEventListener('change',close);
+
+const header=document.querySelector<HTMLElement>('.site-header');
+if(header){
+ const el=header;
+ let previous=Math.max(0,window.scrollY), scheduled=false;
+ const show=()=>el.classList.remove('header-scroll-hidden');
+ function update(){
+   scheduled=false;
+   const y=Math.max(0,window.scrollY);
+   const interacting=nav?.classList.contains('open')||groups.some(g=>g.open)||el.contains(document.activeElement);
+   if(y<=24||interacting){show();previous=y;return;}
+   if(Math.abs(y-previous)<8)return;
+   if(y<previous)show();
+   else if(y>Math.max(el.offsetHeight,100))el.classList.add('header-scroll-hidden');
+   previous=y;
+ }
+ window.addEventListener('scroll',()=>{if(!scheduled){scheduled=true;requestAnimationFrame(update)}},{passive:true});
+ el.addEventListener('focusin',show);
+ button?.addEventListener('click',show);
+ groups.forEach(g=>g.addEventListener('toggle',()=>{if(g.open)show()}));
+ window.addEventListener('pageshow',()=>{previous=Math.max(0,window.scrollY);show()});
+}
 </script>
