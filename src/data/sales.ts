@@ -1,10 +1,10 @@
 export const sales = [
   {
     "route": "winter-wreaths",
-    "title": "Handmade Winter Wreaths in Newent | My Sweet Pea Flowers",
+    "title": "Winter Wreaths in Gloucestershire | My Sweet Pea",
     "description": "Order a handmade winter wreath from My Sweet Pea Flowers near Newent, Gloucestershire. Ask Andrea about available designs, prices and collection.",
-    "h1": "Winter wreaths",
-    "intro": "Bring a little of the outdoors to your door with a handmade winter wreath. Andrea has been busy making wreaths this season, and each order is an opportunity to choose something that suits your home.",
+    "h1": "Handmade winter wreaths in Newent",
+    "intro": "Bring a little of the outdoors to your door with a handmade winter wreath from our flower farm near Newent, Gloucestershire. Ask Andrea about the designs currently available and choose something that suits your home.",
     "sections": [
       {
         "heading": "Choose your winter wreath",
@@ -30,7 +30,7 @@ export const sales = [
     "title": "Fresh Cut Sweet Peas in Newent | My Sweet Pea Flowers",
     "description": "Buy fragrant seasonal sweet peas from our specialist British flower farm near Newent. Ask about available bunches, colours and farm collection.",
     "image": "/images/2026/01/11-1024x768.jpg",
-    "h1": "Fresh cut sweet peas",
+    "h1": "British-grown sweet peas",
     "intro": "Sweet peas are at the heart of My Sweet Pea Flowers. Our family-run farm near Newent grows traditional country garden flowers, including fragrant sweet peas chosen for character and natural beauty.",
     "sections": [
       {
@@ -81,10 +81,10 @@ export const sales = [
   },
   {
     "route": "diy-wedding-flowers",
-    "title": "DIY Wedding Flowers in Gloucestershire | My Sweet Pea",
+    "title": "DIY Wedding Flower Buckets | My Sweet Pea",
     "description": "Plan your DIY wedding flowers with seasonal flower buckets from our Newent farm. Discuss your date, colours and collection requirements.",
     "image": "/images/2026/01/1-1-1024x768.jpg",
-    "h1": "DIY wedding flowers",
+    "h1": "DIY wedding flowers and flower buckets",
     "intro": "If you love the look of natural, seasonal wedding flowers and want to arrange them yourself, our loose flower buckets offer a practical way to buy fresh flowers and foliage.",
     "sections": [
       {
@@ -111,7 +111,7 @@ export const sales = [
     "title": "Wholesale British Flowers for Florists | My Sweet Pea",
     "description": "Enquire about seasonal British cut flowers for professional florists and shops, grown at our Newent flower farm.",
     "image": "/images/2026/01/dcf134e7-9b4f-4ab2-9f7f-e4be7bbd1900-1152x1536.jpg",
-    "h1": "Flowers for professional florists",
+    "h1": "Wholesale British flowers for florists",
     "intro": "My Sweet Pea Flowers supplies seasonal stems to florists, floral designers and shops looking for locally grown British flowers with country garden character.",
     "sections": [
       {

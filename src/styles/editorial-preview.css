@@ -77,3 +77,5 @@ body.editorial-site{background:var(--ms-paper);color:var(--ms-ink);font:400 17px
 
 /* Sticky header reveals on upward scrolling, without layout shifts. */
 .flower.editorial-site .site-header{position:sticky;top:0;left:auto;right:auto;z-index:100;transform:translateY(0);transition:transform .28s ease;background:var(--ms-paper)}.flower.editorial-site .site-header.header-scroll-hidden{transform:translateY(calc(-100% - 2px))}.flower.editorial-site .site-header:focus-within{transform:translateY(0)}@media(prefers-reduced-motion:reduce){.flower.editorial-site .site-header{transition:none}}
+
+.flower .unified-footer .uf-bottom>div{align-items:center}.flower .unified-footer .uf-sign-in{display:inline-flex;align-items:center;gap:6px;border:1px solid #a6b7a2;padding:6px 10px;min-height:32px;white-space:nowrap;text-decoration:none;transition:background .2s}.flower .unified-footer .uf-sign-in:hover,.flower .unified-footer .uf-sign-in:focus-visible{background:#fcfaf6;text-decoration:none}
