@@ -285,5 +285,53 @@ export const sales = [
     ],
     "cta": "Ask about available flowers",
     "link": "https://wa.me/447944495425?text=I%20am%20interested%20in%20buying%20flowers.%20I%20found%20your%20Flowers%20for%20Sale%20near%20Ledbury%20page.%20What%20is%20available%3F"
+  },
+  {
+    "route": "wedding-flowers",
+    "title": "Wedding Flowers in Gloucestershire | My Sweet Pea Flowers",
+    "description": "Seasonal British wedding flowers grown near Newent. Andrea can discuss your wedding arrangements and the flowers available for your date.",
+    "h1": "Wedding Flowers in Gloucestershire",
+    "intro": "Seasonal British wedding flowers grown near Newent. Andrea can discuss your wedding arrangements and the flowers available for your date.",
+    "image": "/images/2026/01/sweet-peas-5-1024x683.jpg",
+    "sections": [
+      {
+        "heading": "Tell us about your wedding",
+        "text": "Share your date, venue, colours, budget and the arrangements you need, including bridal bouquets or table flowers. Andrea has decades of flower-arranging experience. Confirm the exact service and price before booking."
+      },
+      {
+        "heading": "Seasonal flowers",
+        "text": "Our country garden blooms change with the season. We can discuss alternatives, DIY buckets or flowers supplied to your own florist."
+      },
+      {
+        "heading": "Collection and delivery",
+        "text": "Please agree delivery, collection and any on-the-day involvement in advance. The existing trade supply service does not include installation."
+      }
+    ],
+    "cta": "Enquire about wedding flowers",
+    "link": "/contact-us/?service=Wedding%20flowers&from=%2Fwedding-flowers%2F#enquiry"
+  },
+  {
+    "route": "event-flowers",
+    "title": "Event Flowers in Gloucestershire | My Sweet Pea Flowers",
+    "description": "Bring seasonal British flowers to your dinner, gathering, workshop or special occasion.",
+    "h1": "Event Flowers in Gloucestershire",
+    "intro": "Bring seasonal British flowers to your dinner, gathering, workshop or special occasion.",
+    "image": "/images/2026/01/sweet-peas-5-1024x683.jpg",
+    "sections": [
+      {
+        "heading": "Flowers for tables and gatherings",
+        "text": "Tell us the date, number of tables, budget and desired style. We can discuss bouquets, loose stems or arrangements, subject to availability."
+      },
+      {
+        "heading": "Workshops and creative projects",
+        "text": "Our loose flower buckets are a practical option for arranging your own displays. Ask about quantities and seasonal colours."
+      },
+      {
+        "heading": "Plan your order",
+        "text": "We confirm prices, availability and collection or any agreed delivery before you order. On-site event styling is not assumed."
+      }
+    ],
+    "cta": "Enquire about event flowers",
+    "link": "/contact-us/?service=Event%20flowers&from=%2Fevent-flowers%2F#enquiry"
   }
 ];
