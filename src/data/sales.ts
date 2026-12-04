@@ -54,7 +54,7 @@ export const sales = [
   },
   {
     "route": "british-grown-flowers",
-    "title": "British-Grown Flowers in Gloucestershire | My Sweet Pea Flowers",
+    "title": "British Flowers in Gloucestershire | My Sweet Pea",
     "description": "Discover seasonal British cut flowers grown near Newent for bouquets, DIY arrangements and professional florists.",
     "image": "/images/2026/01/4-1024x1024.jpg",
     "h1": "British-grown flowers",
@@ -81,7 +81,7 @@ export const sales = [
   },
   {
     "route": "diy-wedding-flowers",
-    "title": "DIY Wedding Flowers in Gloucestershire | My Sweet Pea Flowers",
+    "title": "DIY Wedding Flowers in Gloucestershire | My Sweet Pea",
     "description": "Plan your DIY wedding flowers with seasonal flower buckets from our Newent farm. Discuss your date, colours and collection requirements.",
     "image": "/images/2026/01/1-1-1024x768.jpg",
     "h1": "DIY wedding flowers",
@@ -108,7 +108,7 @@ export const sales = [
   },
   {
     "route": "wholesale-flowers",
-    "title": "Wholesale British Flowers for Florists | My Sweet Pea Flowers",
+    "title": "Wholesale British Flowers for Florists | My Sweet Pea",
     "description": "Enquire about seasonal British cut flowers for professional florists and shops, grown at our Newent flower farm.",
     "image": "/images/2026/01/dcf134e7-9b4f-4ab2-9f7f-e4be7bbd1900-1152x1536.jpg",
     "h1": "Flowers for professional florists",
@@ -135,7 +135,7 @@ export const sales = [
   },
   {
     "route": "seasonal-flowers",
-    "title": "Seasonal British Cut Flowers: Availability | My Sweet Pea Flowers",
+    "title": "Seasonal British Cut Flower Availability | My Sweet Pea",
     "description": "Explore the British flower growing seasons and ask about current availability at our Newent flower farm.",
     "image": "/images/2026/01/18-1024x1024.jpg",
     "h1": "Seasonal flower availability",
@@ -243,7 +243,7 @@ export const sales = [
   },
   {
     "route": "flowers-for-sale-forest-of-dean",
-    "title": "Flowers for Sale near the Forest of Dean | My Sweet Pea Flowers",
+    "title": "Flowers near the Forest of Dean | My Sweet Pea",
     "description": "Flowers for Sale near the Forest of Dean from our Newent farm. Ask about seasonal bouquets, sweet peas, flower buckets and collection.",
     "image": "/images/2026/01/5-1-1152x1536.jpg",
     "h1": "Flowers for Sale near the Forest of Dean",
@@ -378,7 +378,7 @@ export const sales = [
   },
   {
     "route": "table-flowers",
-    "title": "Seasonal Table Flowers in Gloucestershire | My Sweet Pea Flowers",
+    "title": "Table Flowers in Gloucestershire | My Sweet Pea",
     "description": "Bring natural colour to your table with British-grown flowers for dinners, small gatherings and special occasions.",
     "h1": "Table flowers",
     "intro": "Bring natural colour to your table with British-grown flowers for dinners, small gatherings and special occasions.",
@@ -405,7 +405,7 @@ export const sales = [
   },
   {
     "route": "business-flowers",
-    "title": "Flowers for Businesses in Gloucestershire | My Sweet Pea Flowers",
+    "title": "Business Flowers in Gloucestershire | My Sweet Pea",
     "description": "Local businesses looking for seasonal flowers can enquire about fresh bouquets or loose stems from our Newent farm.",
     "h1": "Business flowers",
     "intro": "Local businesses looking for seasonal flowers can enquire about fresh bouquets or loose stems from our Newent farm.",
@@ -432,7 +432,7 @@ export const sales = [
   },
   {
     "route": "flower-subscriptions",
-    "title": "Seasonal Flower Subscription Enquiries in Newent | My Sweet Pea Flowers",
+    "title": "Regular Flower Orders in Newent | My Sweet Pea",
     "description": "Enjoy seasonal flowers more often by asking about repeat bouquet orders from My Sweet Pea Flowers.",
     "h1": "Regular seasonal flowers",
     "intro": "Enjoy seasonal flowers more often by asking about repeat bouquet orders from My Sweet Pea Flowers.",
@@ -486,7 +486,7 @@ export const sales = [
   },
   {
     "route": "bespoke-flower-arrangements",
-    "title": "Bespoke Flower Arrangements in Gloucestershire | My Sweet Pea Flowers",
+    "title": "Bespoke Flowers in Gloucestershire | My Sweet Pea",
     "description": "Tell Andrea about your occasion and the style of seasonal flowers you would like. Each enquiry starts with the flowers available and your preferences.",
     "h1": "Bespoke flower arrangements",
     "intro": "Tell Andrea about your occasion and the style of seasonal flowers you would like. Each enquiry starts with the flowers available and your preferences.",

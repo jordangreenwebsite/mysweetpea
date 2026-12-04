@@ -11,7 +11,8 @@ export const journal = [
     "image": "/images/2026/01/11-1024x768.jpg",
     "imageAlt": "Pink, purple and cream sweet peas",
     "practicalHeading": "Check your date before ordering",
-    "practical": "For a June wedding, contact the grower in spring rather than assuming the crop will be ready. Ask whether the flowers are grown under cover, which colours are expected and what substitutes would work with your palette. If scent is the priority, say so. A date-specific availability check is more useful than a national flowering calendar."
+    "practical": "For a June wedding, contact the grower in spring rather than assuming the crop will be ready. Ask whether the flowers are grown under cover, which colours are expected and what substitutes would work with your palette. If scent is the priority, say so. A date-specific availability check is more useful than a national flowering calendar.",
+    "seoTitle": "When are sweet peas in season in the UK? | My Sweet Pea"
   },
   {
     "route": "flower-journal/cut-sweet-pea-care",
@@ -25,7 +26,8 @@ export const journal = [
     "image": "/images/2026/01/14-768x768.jpg",
     "imageAlt": "Freshly cut sweet peas being sorted into buckets",
     "practicalHeading": "A simple vase routine",
-    "practical": "Wash the vase before filling it. Check the water each morning and replace it if cloudy. Remove fading stems rather than leaving them in the arrangement. Sweet pea stems can be short, so choose a vessel that supports them without forcing the flowers together. If they arrive wrapped, follow the grower's instructions first."
+    "practical": "Wash the vase before filling it. Check the water each morning and replace it if cloudy. Remove fading stems rather than leaving them in the arrangement. Sweet pea stems can be short, so choose a vessel that supports them without forcing the flowers together. If they arrive wrapped, follow the grower's instructions first.",
+    "seoTitle": "How to make cut sweet peas last longer | My Sweet Pea"
   },
   {
     "route": "flower-journal/diy-wedding-flower-quantities",
@@ -39,7 +41,8 @@ export const journal = [
     "image": "/images/2026/01/1-1-1024x768.jpg",
     "imageAlt": "Buckets of colourful cut flowers",
     "practicalHeading": "Work through a real example",
-    "practical": "For six tables with three bud vases each, you need eighteen vases. If a test vase uses three stems, that is 54 stems before allowing for breakages or substitutions. Add bouquets and any larger displays separately. This is an example, not a guaranteed bucket yield; ask the grower to help translate your list into an order."
+    "practical": "For six tables with three bud vases each, you need eighteen vases. If a test vase uses three stems, that is 54 stems before allowing for breakages or substitutions. Add bouquets and any larger displays separately. This is an example, not a guaranteed bucket yield; ask the grower to help translate your list into an order.",
+    "seoTitle": "How Many Flowers for a DIY Wedding? | My Sweet Pea"
   },
   {
     "route": "flower-journal/diy-wedding-flower-costs",
@@ -53,7 +56,8 @@ export const journal = [
     "image": "/images/2026/01/8-1024x1024.jpg",
     "imageAlt": "Small flower bouquets with long ribbons",
     "practicalHeading": "Make a budget before buying",
-    "practical": "Separate flowers, containers, transport, tools and arranging time. Ask whether foliage is included and whether buckets must be returned. Compare a quote for arranged bouquets with a loose-stem order on the same scope, rather than comparing only the price of the flowers."
+    "practical": "Separate flowers, containers, transport, tools and arranging time. Ask whether foliage is included and whether buckets must be returned. Compare a quote for arranged bouquets with a loose-stem order on the same scope, rather than comparing only the price of the flowers.",
+    "seoTitle": "How much do DIY wedding flowers cost? | My Sweet Pea"
   },
   {
     "route": "flower-journal/may-seasonal-flowers",
@@ -67,7 +71,8 @@ export const journal = [
     "image": "/images/2026/01/flowers-4-1024x684.jpg",
     "imageAlt": "White flowers in warm sunlight",
     "practicalHeading": "Plan around the actual crop",
-    "practical": "For a late-spring occasion, ask about a soft palette rather than requesting an exact variety from a photograph. Ask whether the stems are long enough for your chosen vessels. If your date is fixed, confirm alternatives and a collection time before committing."
+    "practical": "For a late-spring occasion, ask about a soft palette rather than requesting an exact variety from a photograph. Ask whether the stems are long enough for your chosen vessels. If your date is fixed, confirm alternatives and a collection time before committing.",
+    "seoTitle": "What flowers are in season in May? | My Sweet Pea"
   },
   {
     "route": "flower-journal/june-seasonal-flowers",
@@ -81,7 +86,8 @@ export const journal = [
     "image": "/images/2026/01/18-1024x1024.jpg",
     "imageAlt": "Sweet peas growing inside the greenhouse",
     "practicalHeading": "A June ordering checklist",
-    "practical": "Tell the farm your event date, approximate quantities, whether scent matters and whether you need arranged flowers or loose stems. Ask when the grower can confirm the crop. If you are preparing the displays yourself, allow time to condition the stems before arranging."
+    "practical": "Tell the farm your event date, approximate quantities, whether scent matters and whether you need arranged flowers or loose stems. Ask when the grower can confirm the crop. If you are preparing the displays yourself, allow time to condition the stems before arranging.",
+    "seoTitle": "What flowers are in season in June? | My Sweet Pea"
   },
   {
     "route": "flower-journal/july-seasonal-flowers",
@@ -95,7 +101,8 @@ export const journal = [
     "image": "/images/2026/01/5-1-1152x1536.jpg",
     "imageAlt": "Orange and blue seasonal blooms",
     "practicalHeading": "Transport in warm weather",
-    "practical": "Bring upright containers and clear a space in your vehicle before collection. Avoid leaving the flowers in a parked car while running other errands. At your destination, place them in clean water away from direct sun and follow the advice for the particular varieties."
+    "practical": "Bring upright containers and clear a space in your vehicle before collection. Avoid leaving the flowers in a parked car while running other errands. At your destination, place them in clean water away from direct sun and follow the advice for the particular varieties.",
+    "seoTitle": "What flowers are in season in July? | My Sweet Pea"
   },
   {
     "route": "flower-journal/british-vs-imported-flowers",
@@ -109,7 +116,8 @@ export const journal = [
     "image": "/images/2026/01/4-1024x1024.jpg",
     "imageAlt": "Rows of flowers growing at the farm",
     "practicalHeading": "Questions worth asking your grower",
-    "practical": "Ask what is actually flowering, where the flowers were grown, whether stems are supplied arranged or loose and how collection works. If environmental impact matters to you, ask about growing and transport practices rather than relying on a single label. Buy what suits your date and needs."
+    "practical": "Ask what is actually flowering, where the flowers were grown, whether stems are supplied arranged or loose and how collection works. If environmental impact matters to you, ask about growing and transport practices rather than relying on a single label. Buy what suits your date and needs.",
+    "seoTitle": "British-grown vs imported flowers | My Sweet Pea"
   },
   {
     "route": "flower-journal/conditioning-cut-flowers",
@@ -123,7 +131,8 @@ export const journal = [
     "image": "/images/2026/01/02066ca1-26a6-4410-a934-83da08442f69-768x1024.jpg",
     "imageAlt": "Buckets of blue and mixed seasonal cut flowers",
     "practicalHeading": "Set up before collecting",
-    "practical": "Have clean buckets, sharp scissors, fresh water and a suitable cool space ready. Unwrap the stems carefully and keep different stem types separate if their conditioning needs differ. Do not leave foliage submerged. Ask the grower about any particularly delicate varieties."
+    "practical": "Have clean buckets, sharp scissors, fresh water and a suitable cool space ready. Unwrap the stems carefully and keep different stem types separate if their conditioning needs differ. Do not leave foliage submerged. Ask the grower about any particularly delicate varieties.",
+    "seoTitle": "How to condition freshly cut flowers | My Sweet Pea"
   },
   {
     "route": "flower-journal/what-is-a-flower-bucket",
@@ -137,7 +146,8 @@ export const journal = [
     "image": "/images/2026/01/1-1024x1024.jpg",
     "imageAlt": "Sunflowers and mixed stems in a bucket",
     "practicalHeading": "Choose a bucket for the job",
-    "practical": "For a single vase, a ready-made bouquet may be simpler. For a series of small arrangements, loose stems can offer more flexibility. Describe the number and size of your containers, then ask the grower to recommend a suitable quantity. A bucket size is not a universal stem-count measure."
+    "practical": "For a single vase, a ready-made bouquet may be simpler. For a series of small arrangements, loose stems can offer more flexibility. Describe the number and size of your containers, then ask the grower to recommend a suitable quantity. A bucket size is not a universal stem-count measure.",
+    "seoTitle": "What is a DIY flower bucket? | My Sweet Pea"
   },
   {
     "route": "flower-journal/country-garden-wedding-bouquet",
@@ -151,7 +161,8 @@ export const journal = [
     "image": "/images/2026/01/e4f49b7f-6447-4519-aa25-2ee352c323c5-768x1024.jpg",
     "imageAlt": "Colourful hand-tied bouquets",
     "practicalHeading": "Try a practice bouquet first",
-    "practical": "Use inexpensive practice stems to check the handle size and how the bouquet looks in photographs. Keep a clean vase ready, protect delicate flowers from crushing, and decide how the finished bouquet will travel. For a wedding, make a realistic plan for who will arrange the flowers and when."
+    "practical": "Use inexpensive practice stems to check the handle size and how the bouquet looks in photographs. Keep a clean vase ready, protect delicate flowers from crushing, and decide how the finished bouquet will travel. For a wedding, make a realistic plan for who will arrange the flowers and when.",
+    "seoTitle": "Create a Country Garden Wedding Bouquet | My Sweet Pea"
   },
   {
     "route": "flower-journal/buying-direct-from-a-flower-farm",
@@ -165,7 +176,8 @@ export const journal = [
     "image": "/images/2026/01/3-1024x1024.jpg",
     "imageAlt": "Grower holding freshly cut sweet peas",
     "practicalHeading": "Before you set off",
-    "practical": "Confirm your order, collection address and appointment. Ask whether the flowers will be wrapped or in a bucket, whether you need to bring a container and what to do with them on arrival home. A working farm may not be open for walk-in purchases."
+    "practical": "Confirm your order, collection address and appointment. Ask whether the flowers will be wrapped or in a bucket, whether you need to bring a container and what to do with them on arrival home. A working farm may not be open for walk-in purchases.",
+    "seoTitle": "Buying Flowers Direct from a Flower Farm | My Sweet Pea"
   },
   {
     "route": "flower-journal/winter-wreath-care",
@@ -177,7 +189,8 @@ export const journal = [
     "related": "/winter-wreaths/",
     "source": "",
     "practicalHeading": "Check the hanging position",
-    "practical": "Choose a secure fixing appropriate for the weight of the wreath and the door surface. Ask the maker whether the design contains fresh, dried or mixed materials before misting or watering. Inspect it after windy weather and move it to shelter if the materials are becoming damaged."
+    "practical": "Choose a secure fixing appropriate for the weight of the wreath and the door surface. Ask the maker whether the design contains fresh, dried or mixed materials before misting or watering. Inspect it after windy weather and move it to shelter if the materials are becoming damaged.",
+    "seoTitle": "How to Care for a Handmade Winter Wreath | My Sweet Pea"
   },
   {
     "route": "flower-journal/ordering-wedding-flowers",
@@ -191,7 +204,8 @@ export const journal = [
     "image": "/images/2026/01/6-1024x1024.jpg",
     "imageAlt": "Rustic wedding welcome display with flowers",
     "practicalHeading": "Make one shared wedding brief",
-    "practical": "Prepare a list of arrangements with the number of tables and attendants, alongside a few inspiration images. Tell Andrea which flowers or colours matter most and which are flexible. Agree what is included in the price, who collects or delivers, and whether installation is part of the booking."
+    "practical": "Prepare a list of arrangements with the number of tables and attendants, alongside a few inspiration images. Tell Andrea which flowers or colours matter most and which are flexible. Agree what is included in the price, who collects or delivers, and whether installation is part of the booking.",
+    "seoTitle": "What to Tell Your Wedding Florist | My Sweet Pea"
   },
   {
     "route": "flower-journal/flowers-for-dinner-tables",
@@ -205,7 +219,8 @@ export const journal = [
     "image": "/images/2026/01/e112c9e6-5d61-4d1e-855d-6fbe53e310c7-768x1024.jpg",
     "imageAlt": "Mixed cut flowers with white daisies",
     "practicalHeading": "Measure your table first",
-    "practical": "For a narrow table, try a few low bud vases rather than a wide centrepiece. Leave enough room for serving dishes and check the height from a seated position. Use stable containers and avoid strongly scented flowers close to food if your guests prefer a subtle fragrance."
+    "practical": "For a narrow table, try a few low bud vases rather than a wide centrepiece. Leave enough room for serving dishes and check the height from a seated position. Use stable containers and avoid strongly scented flowers close to food if your guests prefer a subtle fragrance.",
+    "seoTitle": "Flowers for Dinner Tables and Small Events | My Sweet Pea"
   },
   {
     "route": "flower-journal/collecting-flowers-from-farm",
@@ -219,6 +234,7 @@ export const journal = [
     "image": "/images/2026/01/4-1-1024x768.jpg",
     "imageAlt": "Buckets of sweet peas on a table",
     "practicalHeading": "Prepare a collection kit",
-    "practical": "Bring a clean container if requested, a towel to protect the vehicle and a way to secure upright buckets. Avoid putting heavy luggage against the flowers. Check the collection time with Andrea, then plan to take the stems straight to their destination."
+    "practical": "Bring a clean container if requested, a towel to protect the vehicle and a way to secure upright buckets. Avoid putting heavy luggage against the flowers. Check the collection time with Andrea, then plan to take the stems straight to their destination.",
+    "seoTitle": "Collecting Flowers from a Flower Farm | My Sweet Pea"
   }
 ];
