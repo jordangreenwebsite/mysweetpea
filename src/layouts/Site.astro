@@ -27,4 +27,6 @@ for(const track of document.querySelectorAll<HTMLElement>('.gallery--slider, .ga
  const toggle=document.createElement('button');toggle.type='button';toggle.textContent=paused?'Play':'Pause';toggle.addEventListener('click',()=>{paused=!paused;toggle.textContent=paused?'Play':'Pause'});controls.append(toggle);track.insertAdjacentElement('afterend',controls);
  const wrap=track.parentElement!;wrap.addEventListener('pointerenter',()=>hover=true);wrap.addEventListener('pointerleave',()=>hover=false);const observer=new IntersectionObserver(entries=>{visible=entries[0].isIntersecting},{threshold:.15});observer.observe(track);setInterval(()=>{if(!paused&&!hover&&visible&&!document.hidden&&!wrap.contains(document.activeElement))move()},4500);
 }
+</script><script>
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window){const nodes=document.querySelectorAll('.reveal');if(nodes.length){document.documentElement.classList.add('reveal-ready');const observer=new IntersectionObserver(entries=>{for(const entry of entries)if(entry.isIntersecting){entry.target.classList.add('in-view');observer.unobserve(entry.target)}},{threshold:.08});nodes.forEach(n=>observer.observe(n));}}
 </script></body></html>
