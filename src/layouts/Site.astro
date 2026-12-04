@@ -2,7 +2,7 @@
 const {title,description,styles=[],noindex=false,image='/images/2026/01/sweet-pea-scaled.jpg',route=''}=Astro.props;
 import {origin,logo,business,pageUrl} from '../data/seo';
 import '../styles/editorial-preview.css';
-const editorial=styles.includes('sales.css');
+const editorial=true;
 const hero=route===''?'/images/2026/01/sweet-pea-mobile.webp':image;
 const canonical=noindex?new URL(Astro.url.pathname,origin).href:pageUrl(route);
 const schema={'@context':'https://schema.org','@graph':[business,{'@type':'WebSite','@id':origin+'/#website',url:origin+'/',name:'My Sweet Pea Flowers',publisher:{'@id':business['@id']}},{'@type':'WebPage','@id':canonical+'#webpage',url:canonical,name:title,description,inLanguage:'en-GB',isPartOf:{'@id':origin+'/#website'},about:{'@id':business['@id']}}]};
@@ -20,4 +20,14 @@ dialog?.querySelector('button')?.addEventListener('click',()=>dialog.close());di
 document.addEventListener('click',e=>{if(!['mysweetpeaflowers.com','www.mysweetpeaflowers.com'].includes(location.hostname)||!(e.target instanceof Element))return;const a=e.target.closest<HTMLAnchorElement>('a[href]');if(!a)return;const u=new URL(a.href);const kind=u.hostname==='wa.me'||u.hostname==='api.whatsapp.com'?'whatsapp_click':u.protocol==='tel:'?'phone_click':u.protocol==='mailto:'?'email_click':u.hostname==='pay.sumup.com'?'checkout_click':'';if(!kind)return;const body=JSON.stringify({id:crypto.randomUUID(),kind,path:location.pathname});const endpoint='https://portal.prunusmedia.com/api/public/flower-activity';if(!navigator.sendBeacon?.(endpoint,new Blob([body],{type:'text/plain'})))void fetch(endpoint,{method:'POST',body,keepalive:true,headers:{'Content-Type':'text/plain'}}).catch(()=>{});},true);
 </script><script>
 if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window){const observer=new IntersectionObserver(entries=>{for(const e of entries){if(e.isIntersecting){const item=e.target as HTMLElement;item.animate([{opacity:.3,transform:'translateY(22px)'},{opacity:1,transform:'none'}],{duration:650,easing:'ease-out'});item.dataset.revealed='true';observer.unobserve(item)}}},{threshold:.12});document.querySelectorAll('.editorial-page [data-reveal]').forEach(i=>observer.observe(i))}
+</script><script>
+for(const track of document.querySelectorAll<HTMLElement>('.original-content .swiper-wrapper')){
+ if(track.children.length<2)continue;
+ let paused=matchMedia('(prefers-reduced-motion: reduce)').matches,hover=false,visible=false;
+ const controls=document.createElement('div');controls.className='native-carousel-controls';
+ const move=(dir:number)=>{const first=track.firstElementChild as HTMLElement;const step=first.getBoundingClientRect().width+(parseFloat(getComputedStyle(track).gap)||0);const max=track.scrollWidth-track.clientWidth;if(max<3)return;let target=track.scrollLeft+dir*step;if(dir>0&&track.scrollLeft>=max-4)target=0;if(dir<0&&track.scrollLeft<=4)target=max;track.scrollTo({left:Math.max(0,Math.min(max,target)),behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})};
+ for(const [name,direction] of [['Previous',-1],['Next',1]] as const){const b=document.createElement('button');b.type='button';b.textContent=name;b.addEventListener('click',()=>move(direction));controls.append(b)}
+ const pause=document.createElement('button');pause.type='button';pause.textContent=paused?'Play':'Pause';pause.addEventListener('click',()=>{paused=!paused;pause.textContent=paused?'Play':'Pause'});controls.append(pause);const wrapper=track.closest('.flower-swiper-wrapper')||track.parentElement!;wrapper.insertAdjacentElement('afterend',controls);wrapper.addEventListener('pointerenter',()=>hover=true);wrapper.addEventListener('pointerleave',()=>hover=false);new IntersectionObserver(e=>visible=e[0].isIntersecting,{threshold:.1}).observe(track);setInterval(()=>{if(!paused&&!hover&&visible&&!document.hidden&&!wrapper.contains(document.activeElement)&&!controls.contains(document.activeElement))move(1)},4500);
+}
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){const obs=new IntersectionObserver(entries=>{for(const e of entries){if(e.isIntersecting){(e.target as HTMLElement).animate([{opacity:.5,transform:'translateY(20px)'},{opacity:1,transform:'none'}],{duration:600,easing:'ease-out'});obs.unobserve(e.target)}}},{threshold:.1});document.querySelectorAll('.original-content>.garden-section .section-container').forEach(e=>obs.observe(e))}
 </script></body></html>

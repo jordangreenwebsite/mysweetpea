@@ -7,3 +7,6 @@ Reference: https://petalon.co.uk/. Borrow the farm-first visual hierarchy, disti
 
 ## Release boundary
 This retry lives on a separate preview branch. Original page content and CSS are unchanged; only the shared footer is intentionally replaced. The new stylesheet is imported and bundled by Astro, not served as a separately queued change. Do not promote without visual approval.
+
+## Unified site design
+Owner approved the editorial direction and footer. Apply the same header, hero typography, palette and action styles to original pages while preserving their text, photography and established URLs. The main Shop page is the sole shopping hub; bouquet and flower bucket URLs remain useful information pages and support SEO. No changes to the live production branch until approval.
