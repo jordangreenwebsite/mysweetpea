@@ -1,0 +1,11 @@
+{
+  "route": "pick-your-own",
+  "title": "Pick Your Own – MySweetPea",
+  "description": "Pick-your-own flowers. Our pick-your-own flowers days will be launching soon. During the growing season, you'll be able to visit the farm and wander the fl",
+  "styles": [
+    "post-309-defaults.css",
+    "post-309.css"
+  ],
+  "html": "<section class=\"garden-section-309-100 garden-section\">\n              \n  \n  \n\t\n\n  <div class=\"section-background-overlay\"></div>\n\n\n<div class=\"section-container\"><div class=\"garden-div-309-101 garden-div\">\n  \n  \n\t\n\n\n\n<h2 class=\"garden-heading-309-102 garden-heading\">\nPick-your-own flowers.\n</h2><div class=\"garden-text-309-103 garden-text\">\nOur pick-your-own flowers days will be launching soon. <br><br>During the growing season, you'll be able to visit the farm and wander the flower beds, choosing your own blooms to take home. It's a relaxed, seasonal way to enjoy the flowers at their best. <br><br>We're currently preparing the beds and final details. Dates and booking information will be shared here once confirmed. \n</div>\n</div></div>\n</section><section class=\"garden-section-309-104 garden-section\">\n  \n  \n\t\n\n\n\n<div class=\"section-container\"><h1 class=\"garden-heading-309-105 garden-heading\">\nComing soon - please check back or follow along for updates.\n</h1></div>\n</section>",
+  "noindex": false
+}
