@@ -213,5 +213,77 @@ export const sales = [
     ],
     "cta": "Ask about flowers near Gloucester",
     "link": "https://wa.me/447944495425?text=I%20am%20near%20Gloucester%20and%20interested%20in%20buying%20flowers.%20What%20is%20available%3F"
+  },
+  {
+    "route": "flowers-for-sale-forest-of-dean",
+    "title": "Flowers for Sale near the Forest of Dean | My Sweet Pea Flowers",
+    "description": "Flowers for Sale near the Forest of Dean from our Newent farm. Ask about seasonal bouquets, sweet peas, flower buckets and collection.",
+    "image": "/images/2026/01/sweet-peas-3-1024x684.jpg",
+    "h1": "Flowers for Sale near the Forest of Dean",
+    "intro": "For customers in the Forest of Dean who prefer locally grown blooms to a standard shop bouquet, our Newent farm offers pre-arranged collection.",
+    "sections": [
+      {
+        "heading": "For home arrangements",
+        "text": "Choose a fresh bouquet if you want something ready to display, or a flower bucket if you enjoy arranging your own stems. The farm's specialist sweet peas are seasonal, so enquire ahead."
+      },
+      {
+        "heading": "For events and gifts",
+        "text": "If you have a gathering in the Forest of Dean, ask about quantities and collection times before buying. Gift bouquet delivery may be available by agreement; we do not offer a guaranteed delivery service across the district."
+      },
+      {
+        "heading": "Plan your journey",
+        "text": "We are at Great Boulsdon Farm near Newent, GL18 1JJ. Confirm the order and collection time before setting out, and bring a suitable container if collecting loose stems."
+      }
+    ],
+    "cta": "Ask about available flowers",
+    "link": "https://wa.me/447944495425?text=I%20am%20interested%20in%20buying%20flowers.%20I%20found%20your%20Flowers%20for%20Sale%20near%20the%20Forest%20of%20Dean%20page.%20What%20is%20available%3F"
+  },
+  {
+    "route": "flowers-for-sale-ross-on-wye",
+    "title": "Flowers for Sale near Ross-on-Wye | My Sweet Pea Flowers",
+    "description": "Flowers for Sale near Ross-on-Wye from our Newent farm. Ask about seasonal bouquets, sweet peas, flower buckets and collection.",
+    "image": "/images/2026/01/sweet-peas-3-1024x684.jpg",
+    "h1": "Flowers for Sale near Ross-on-Wye",
+    "intro": "Our flower farm near Newent is an option for customers in the Ross-on-Wye area who are looking for seasonal British flowers to collect.",
+    "sections": [
+      {
+        "heading": "Buying from a grower",
+        "text": "Rather than choosing from a fixed catalogue of varieties, ask what is flowering. We can discuss a seasonal bouquet, a gift or loose stems for your own arrangements."
+      },
+      {
+        "heading": "Wedding and event enquiries",
+        "text": "If you are planning an event in the Wye Valley, share your date and the number of arrangements with us. We supply flowers for you or your florist to arrange, not installation services."
+      },
+      {
+        "heading": "Collection from Newent",
+        "text": "We are based in Gloucestershire, not in Ross-on-Wye itself. Please agree the collection date before travelling to Top Barn, Great Boulsdon Farm, GL18 1JJ."
+      }
+    ],
+    "cta": "Ask about available flowers",
+    "link": "https://wa.me/447944495425?text=I%20am%20interested%20in%20buying%20flowers.%20I%20found%20your%20Flowers%20for%20Sale%20near%20Ross-on-Wye%20page.%20What%20is%20available%3F"
+  },
+  {
+    "route": "flowers-for-sale-ledbury",
+    "title": "Flowers for Sale near Ledbury | My Sweet Pea Flowers",
+    "description": "Flowers for Sale near Ledbury from our Newent farm. Ask about seasonal bouquets, sweet peas, flower buckets and collection.",
+    "image": "/images/2026/01/sweet-peas-3-1024x684.jpg",
+    "h1": "Flowers for Sale near Ledbury",
+    "intro": "If you are looking for locally grown flowers near Ledbury, contact our family-run flower farm outside Newent about seasonal availability.",
+    "sections": [
+      {
+        "heading": "Choose flowers for your plans",
+        "text": "A hand-tied bouquet is suitable for a gift or home display. Loose flower buckets can be more suitable for several small arrangements or a larger creative project."
+      },
+      {
+        "heading": "Ask about sweet peas",
+        "text": "Sweet peas are a speciality at Top Barn. Availability depends on the season, so tell us the date you need flowers rather than assuming a particular variety is in stock."
+      },
+      {
+        "heading": "Arranging collection",
+        "text": "We operate from Great Boulsdon Farm, Newent, GL18 1JJ, and orders are collected by arrangement unless delivery is specifically agreed. Please contact us before visiting."
+      }
+    ],
+    "cta": "Ask about available flowers",
+    "link": "https://wa.me/447944495425?text=I%20am%20interested%20in%20buying%20flowers.%20I%20found%20your%20Flowers%20for%20Sale%20near%20Ledbury%20page.%20What%20is%20available%3F"
   }
 ];
