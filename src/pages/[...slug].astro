@@ -1,10 +1,14 @@
 ---
 import Site from '../layouts/Site.astro';
 import {pages} from '../data/seo';
-export function getStaticPaths(){const sources=import.meta.glob('../content/*.json',{eager:true,import:'default'});return Object.values(sources).filter((page:any)=>!['home-2','weddings'].includes(page.route)).map((page:any)=>({params:{slug:page.route||undefined},props:{page}}))}
-const {page}=Astro.props;
+import {sales} from '../data/sales';
+import {journal} from '../data/journal';
+import SalesPage from '../components/SalesPage.astro';
+import JournalPage from '../components/JournalPage.astro';
+export function getStaticPaths(){const sources=import.meta.glob('../content/*.json',{eager:true,import:'default'});const originals=Object.values(sources).filter((page:any)=>!['home-2','weddings'].includes(page.route)).map((page:any)=>({params:{slug:page.route||undefined},props:{page,kind:'original'}}));const journalIndex={route:'flower-journal',title:'Flower Journal',description:'Practical guides to seasonal British flowers, flower care and DIY wedding flowers.',intro:'Practical guides to enjoying seasonal flowers, planning your arrangements and buying directly from a British flower farm.'};return [...originals,...sales.map(page=>({params:{slug:page.route},props:{page,kind:'sales'}})),...[journalIndex,...journal].map(page=>({params:{slug:page.route},props:{page,kind:'journal'}}))]}
+const {page,kind}=Astro.props;
 const meta=pages[page.route as keyof typeof pages]??page;
-let html=page.html as string;
+let html=(page.html||'') as string;
 if(page.route===''||page.route==='pick-your-own'){
  html=html.replace(/<h1(\s[^>]*)?>/gi,'<h2$1>').replace(/<\/h1>/gi,'</h2>').replace(/<h2(\s[^>]*)>([\s\S]*?)<\/h2>/i,'<h1$1>$2</h1>');
 }
@@ -14,4 +18,4 @@ if(page.route==='contact-us'){
 if(page.route==='')html=html.replaceAll('href="/weddings/"','href="/weddings-shops-florists/"').replaceAll('href="/florists-shops/"','href="/weddings-shops-florists/"');
 if(page.route==='weddings-shops-florists')html=html.replace('proffesional','professional');
 ---
-<Site title={meta.title} description={meta.description} image={meta.image} route={page.route} styles={page.styles} noindex={page.noindex}><Fragment set:html={html}/></Site>
+{kind==='original'?<Site title={meta.title} description={meta.description} image={meta.image} route={page.route} styles={page.styles} noindex={page.noindex}><Fragment set:html={html}/>{page.route===''&&<section class="seasonal-shop"><h2>Buy flowers directly from our farm</h2><div><a href="/winter-wreaths/">Shop handmade winter wreaths</a><a href="/flowers-for-sale-newent/">Flowers for sale in Newent</a><a href="/flowers-for-sale-gloucester/">Flowers near Gloucester</a><a href="/sweet-pea-flowers/">Seasonal sweet peas</a></div></section>}</Site>:<Site title={kind==='journal'?page.title+' | My Sweet Pea Flowers':page.title} description={page.description} image={page.image} route={page.route} styles={['sales.css']} >{kind==='sales'?<SalesPage page={page}/>:<JournalPage page={page}/>}</Site>}
