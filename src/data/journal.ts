@@ -19,14 +19,14 @@ export const journal = [
     "title": "How to make cut sweet peas last longer",
     "description": "Sweet peas are delicate, fragrant cut flowers and benefit from careful handling as soon as you bring them home.",
     "intro": "Sweet peas are delicate, fragrant cut flowers and benefit from careful handling as soon as you bring them home.",
-    "body": "Start with a clean vase, fresh water and flower food according to the packet. Remove leaves below the waterline and trim the stems with clean scissors.",
+    "body": "Start with a clean vase and just a small amount of fresh water. Sweet peas do not need a deep vase of water. Trim the stems with clean scissors and top up the shallow water regularly, taking care not to overfill the vase.",
     "tip": "Keep the vase away from direct sunshine, radiators and ripening fruit. Refresh the water regularly and remove wilting stems. Vase life depends on the variety and conditions.",
     "related": "/sweet-pea-flowers/",
     "source": "https://www.rhs.org.uk/plants/for-places/cut-flowers-conditioning",
     "image": "/images/2026/01/14-768x768.jpg",
     "imageAlt": "Freshly cut sweet peas being sorted into buckets",
     "practicalHeading": "A simple vase routine",
-    "practical": "Wash the vase before filling it. Check the water each morning and replace it if cloudy. Remove fading stems rather than leaving them in the arrangement. Sweet pea stems can be short, so choose a vessel that supports them without forcing the flowers together. If they arrive wrapped, follow the grower's instructions first.",
+    "practical": "Wash the vase before adding a small amount of fresh water. Check the water each morning, top it up as needed and replace it if cloudy. Keep the water shallow throughout. Remove fading stems rather than leaving them in the arrangement. Sweet pea stems can be short, so choose a vessel that supports them without forcing the flowers together. If they arrive wrapped, follow the grower's instructions first.",
     "seoTitle": "How to make cut sweet peas last longer | My Sweet Pea"
   },
   {
