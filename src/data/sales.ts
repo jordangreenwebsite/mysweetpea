@@ -43,7 +43,7 @@ export const sales = [
       },
       {
         "heading": "Looking after your flowers",
-        "text": "Use a clean vase, remove foliage below the waterline, refresh the water and keep flowers away from direct heat. See our flower journal for practical care advice."
+        "text": "Place your sweet peas in a clean vase with a small amount of fresh water. Top it up regularly, keeping the water shallow, and keep your flowers away from direct heat. See our flower journal for practical care advice."
       }
     ],
     "cta": "Ask about sweet peas",
