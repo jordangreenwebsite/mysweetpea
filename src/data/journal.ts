@@ -1,5 +1,21 @@
 export const journal = [
   {
+    "route": "flower-journal/seasonal-wedding-flower-colours",
+    "title": "How to choose wedding flower colours around the British growing season",
+    "description": "Plan wedding flower colours around British-grown seasonal blooms, with a flexible palette and practical questions to ask your Gloucestershire flower grower.",
+    "intro": "Choosing wedding flower colours starts with the feeling you want to create, not a fixed list of stems. British-grown flowers change through the year, and allowing room for the actual crop can help your arrangements feel natural and personal.",
+    "body": "Start with two or three colours drawn from the venue, outfits or stationery. Spring palettes might use fresh greens, cream and softer pinks; later in summer a richer mix of blue, lilac, pink or warm hues may suit garden-style arrangements. Autumn can lend itself to warm tones and texture. These are design ideas, not a guarantee of particular flowers. Growing conditions, varieties and the timing of the crop influence which stems are available on your date. A florist can help you adapt the palette without losing its overall character.",
+    "tip": "Tell Andrea your date and whether you prefer a soft, bright or more muted arrangement. Bring photographs that show the atmosphere you like, rather than an exact shopping list of imported stems. If you are arranging flowers yourself, discuss loose buckets and plan enough time for collection and conditioning. If one particular flower is essential, check its realistic availability before committing to the rest of your design.",
+    "related": "/wedding-flowers/",
+    "source": "https://www.rhs.org.uk/plants/for-places/cut-flowers-growing",
+    "image": "/images/2026/01/dcf134e7-9b4f-4ab2-9f7f-e4be7bbd1900-1152x1536.jpg",
+    "imageAlt": "A close-up of blue, lilac, pink and white flowers at the flower farm",
+    "practicalHeading": "Set a palette before agreeing individual flowers",
+    "practical": "Imagine a summer wedding with a blue-and-white colour scheme. Choose blue and white as the main colours, allow a small amount of pale lilac as a supporting colour, and use greenery to connect the arrangements. An exact shade of blue may be harder to match than a group of complementary shades. Decide which colours are non-negotiable and which can change; share the venue's light and colours with your florist, too. Ask when a grower can confirm the likely availability and agree a suitable substitution approach. If dyed flowers or very precise colour matches matter to you, discuss that early rather than assuming natural seasonal stems can match a fabric swatch exactly.",
+    "seoTitle": "Choosing Seasonal Wedding Flower Colours | My Sweet Pea",
+    "date": "2026-12-24"
+  },
+  {
     "route": "flower-journal/sweet-pea-season-uk",
     "title": "When are sweet peas in season in the UK?",
     "description": "Sweet peas are usually associated with the warmer months, but the exact cutting season depends on planting, variety and weather.",
