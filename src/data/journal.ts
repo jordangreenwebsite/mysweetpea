@@ -1,5 +1,21 @@
 export const journal = [
   {
+    "route": "flower-journal/planning-loose-stem-spring-wedding-flowers",
+    "title": "Planning loose-stem wedding flowers for a spring celebration",
+    "description": "Plan collection, seasonal availability, arranging time and alternatives for loose-stem spring wedding flowers in Gloucestershire.",
+    "intro": "If you are collecting loose stems from a flower grower for a spring wedding, start with three decisions: what you need, when you can arrange the flowers and how flexible your design can be.",
+    "body": "Tulips and daffodils are examples of flowers that grow in British gardens in spring. They are not a promise of the available crop at Top Barn. Early spring and late May may offer quite different stems. Tell the grower your date first, discuss what might be flowering and agree suitable alternatives. Work backwards from your venue access time and decide which arrangements could be assembled beforehand and which will need time at the venue.",
+    "tip": "Send Andrea your arrangement list, date, acceptable colours and who will collect, arrange and transport the flowers. Ask for confirmed availability and a quotation, and follow the grower's advice on storage and conditioning. The illustrated tulips are a stock photograph, not a photograph of a Top Barn crop or a promise of supply.",
+    "related": "/diy-wedding-flowers/",
+    "source": "https://www.rhs.org.uk/plants/for-places/cut-flowers-conditioning",
+    "image": "/images/flower-journal/spring-tulips-6341545.webp",
+    "imageAlt": "Illustrative photograph of pink and white tulips in a glass vase",
+    "practicalHeading": "Work backwards from the wedding day",
+    "practical": "For a Saturday wedding, an example plan is to wash the containers and arrange transport earlier in the week, collect stems at the agreed time, and condition and arrange them before the wedding. Agree the collection day and storage arrangements with your grower based on the flowers supplied. Check that you have enough cool space, clean buckets, a vehicle that can hold stems upright and someone to move finished arrangements to the venue. Ask when the venue allows setup. If you have family commitments on Friday evening, recruit help rather than assuming you can prepare every bouquet yourself. Practise with inexpensive flowers well ahead of the day.",
+    "seoTitle": "Planning DIY Spring Wedding Flowers | My Sweet Pea",
+    "date": "2026-12-28"
+  },
+  {
     "route": "flower-journal/seasonal-wedding-flower-colours",
     "title": "How to choose wedding flower colours around the British growing season",
     "description": "Plan wedding flower colours around British-grown seasonal blooms, with a flexible palette and practical questions to ask your Gloucestershire flower grower.",
