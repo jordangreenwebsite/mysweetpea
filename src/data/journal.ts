@@ -229,14 +229,14 @@ export const journal = [
     "title": "What to tell your florist when ordering wedding flowers",
     "description": "A clear brief helps you and your florist make the best use of seasonal flowers.",
     "intro": "A clear brief helps you and your florist make the best use of seasonal flowers.",
-    "body": "Include your date, venue, approximate budget, colour preferences and list of arrangements. Explain who will be responsible for collection, transport, arranging and setup. If you are planning DIY flowers, include the number and sizes of your containers.",
+    "body": "Include your date, venue, approximate budget, colour preferences and list of arrangements. Ask whether your grower offers prepared wedding flowers, loose stems for you to arrange, or trade supply for your florist. These are different services, so a photograph of a finished display does not tell you what is included. Ask what happens if seasonal varieties are unavailable, when quantities and colours can be confirmed, and what alternatives might suit your brief.",
     "tip": "Share inspiration but allow flexibility for weather and seasonal changes. Confirm the scope, final price and arrangements before booking. At Top Barn, Andrea can discuss wedding flowers as well as loose stems for DIY arrangements.",
     "related": "/wedding-flowers/",
     "source": "",
     "image": "/images/2026/01/6-1024x1024.jpg",
     "imageAlt": "Rustic wedding welcome display with flowers",
     "practicalHeading": "Make one shared wedding brief",
-    "practical": "Prepare a list of arrangements with the number of tables and attendants, alongside a few inspiration images. Tell Andrea which flowers or colours matter most and which are flexible. Agree what is included in the price, who collects or delivers, and whether installation is part of the booking.",
+    "practical": "Prepare a list of arrangements with the number of tables and attendants, alongside a few inspiration images. Tell Andrea which flowers or colours matter most and which are flexible. If you plan to arrange loose stems, ask how long they need to condition, what containers to bring for collection, and whether the venue permits arranging on site. If you need delivery or installation, ask who provides it and at what time. Request the full written scope, price, booking terms and collection or delivery arrangements before committing.",
     "seoTitle": "What to Tell Your Wedding Florist | My Sweet Pea"
   },
   {
